@@ -7,7 +7,7 @@
     "id": "2605.08665",
     "title": "Hint Tuning: Less Data Makes Better Reasoners",
     "year": "2026",
-    "cosine": 0.7745,
+    "cosine": 0.7748,
     "cats": [
      "cs.CL"
     ]
@@ -16,7 +16,7 @@
     "id": "2606.25519",
     "title": "Quantization Inflates Reasoning: Token Inflation as a Hidden Cost of Low-Bit Reasoning Models",
     "year": "2026",
-    "cosine": 0.7611,
+    "cosine": 0.7614,
     "cats": [
      "cs.AI",
      "cs.LG"
@@ -26,7 +26,7 @@
     "id": "2606.02011",
     "title": "Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery",
     "year": "2026",
-    "cosine": 0.7562,
+    "cosine": 0.756,
     "cats": [
      "cs.AI",
      "cs.LG"
@@ -36,7 +36,7 @@
     "id": "2605.16874",
     "title": "Reasoning Can Be Restored by Correcting a Few Decision Tokens",
     "year": "2026",
-    "cosine": 0.753,
+    "cosine": 0.7528,
     "cats": [
      "cs.AI"
     ]
@@ -45,7 +45,7 @@
     "id": "2604.26355",
     "title": "Shorthand for Thought: Compressing LLM Reasoning via Entropy-Guided Supertokens",
     "year": "2026",
-    "cosine": 0.7522,
+    "cosine": 0.7525,
     "cats": [
      "cs.CL"
     ]
@@ -60,7 +60,7 @@
     "id": "2106.05945",
     "title": "Does Knowledge Distillation Really Work?",
     "year": "2021",
-    "cosine": 0.8447,
+    "cosine": 0.8441,
     "cats": [
      "cs.LG",
      "stat.ML"
@@ -70,7 +70,7 @@
     "id": "1910.01348",
     "title": "On the Efficacy of Knowledge Distillation",
     "year": "2019",
-    "cosine": 0.8426,
+    "cosine": 0.8429,
     "cats": [
      "cs.LG",
      "cs.CV"
@@ -80,7 +80,7 @@
     "id": "2205.16004",
     "title": "What Knowledge Gets Distilled in Knowledge Distillation?",
     "year": "2022",
-    "cosine": 0.8289,
+    "cosine": 0.8297,
     "cats": [
      "cs.CV",
      "cs.LG"
@@ -90,7 +90,7 @@
     "id": "2103.00497",
     "title": "Distilling Knowledge via Intermediate Classifiers",
     "year": "2021",
-    "cosine": 0.8256,
+    "cosine": 0.8264,
     "cats": [
      "cs.LG",
      "cs.AI",
@@ -101,7 +101,7 @@
     "id": "2207.05409",
     "title": "Knowledge Condensation Distillation",
     "year": "2022",
-    "cosine": 0.8249,
+    "cosine": 0.8255,
     "cats": [
      "cs.CV"
     ]
@@ -116,7 +116,7 @@
     "id": "2205.09357",
     "title": "Continual Pre-Training Mitigates Forgetting in Language and Vision",
     "year": "2022",
-    "cosine": 0.8563,
+    "cosine": 0.8566,
     "cats": [
      "cs.LG",
      "cs.AI"
@@ -126,7 +126,7 @@
     "id": "2112.09153",
     "title": "An Empirical Investigation of the Role of Pre-training in Lifelong Learning",
     "year": "2021",
-    "cosine": 0.8016,
+    "cosine": 0.8013,
     "cats": [
      "cs.LG",
      "cs.AI",
@@ -138,7 +138,7 @@
     "id": "2610.09835",
     "title": "A Deafening Silence: Catastrophic Forgetting Lives in the Output Embeddings of Tokens the Data Never Speaks",
     "year": "2026",
-    "cosine": 0.7798,
+    "cosine": 0.7802,
     "cats": [
      "cs.CL",
      "cs.AI"
@@ -148,19 +148,19 @@
     "id": "2401.03129",
     "title": "Examining Forgetting in Continual Pre-training of Aligned Large Language Models",
     "year": "2024",
-    "cosine": 0.7786,
+    "cosine": 0.7787,
     "cats": [
      "cs.CL"
     ]
    },
    {
-    "id": "2606.02860",
-    "title": "Forgetting is Not Erasure: Recovering Latent Knowledge via Transport Keys",
-    "year": "2026",
-    "cosine": 0.771,
+    "id": "1812.00543",
+    "title": "Few-Shot Self Reminder to Overcome Catastrophic Forgetting",
+    "year": "2018",
+    "cosine": 0.774,
     "cats": [
      "cs.LG",
-     "cs.AI"
+     "stat.ML"
     ]
    }
   ]
@@ -173,16 +173,25 @@
     "id": "2608.31036",
     "title": "Normalized Low-Rank Adaptation",
     "year": "2026",
-    "cosine": 0.7466,
+    "cosine": 0.7473,
     "cats": [
      "cs.LG"
+    ]
+   },
+   {
+    "id": "2507.00327",
+    "title": "Beyond Low-Rank Tuning: Model Prior-Guided Rank Allocation for Effective Transfer in Low-Data and Large-Gap Regimes",
+    "year": "2025",
+    "cosine": 0.7466,
+    "cats": [
+     "cs.CV"
     ]
    },
    {
     "id": "2609.32002",
     "title": "What Does the Rank Buy? A Spectral and Distributional Analysis of Low-Rank Adaptation",
     "year": "2026",
-    "cosine": 0.7449,
+    "cosine": 0.7452,
     "cats": [
      "cs.AI",
      "cs.LG",
@@ -193,7 +202,7 @@
     "id": "2610.23343",
     "title": "How Finite-Rank Bottlenecks Shape the Low-Rank Adaptation Landscape",
     "year": "2026",
-    "cosine": 0.7437,
+    "cosine": 0.744,
     "cats": [
      "cs.LG"
     ]
@@ -206,17 +215,6 @@
     "cats": [
      "cs.LG"
     ]
-   },
-   {
-    "id": "2506.22809",
-    "title": "Learning Adapter Rank via Symmetry Breaking",
-    "year": "2025",
-    "cosine": 0.7366,
-    "cats": [
-     "cs.LG",
-     "cs.AI",
-     "cs.CL"
-    ]
    }
   ]
  },
@@ -225,53 +223,54 @@
   "profile": "consumer_gpu_compute",
   "hits": [
    {
+    "id": "2608.20711",
+    "title": "AsmEvo: Agentic Assembly-Level Optimization of AMD GPU Kernels with Functional Equivalence Verification",
+    "year": "2026",
+    "cosine": 0.748,
+    "cats": [
+     "cs.CL"
+    ]
+   },
+   {
+    "id": "2608.02611",
+    "title": "KernelBrain: Coarse-to-Fine, Budget-Aware Search for Agentic GPU Kernel Optimization",
+    "year": "2026",
+    "cosine": 0.6995,
+    "cats": [
+     "cs.DC",
+     "cs.AI",
+     "cs.LG",
+     "cs.SE"
+    ]
+   },
+   {
     "id": "2609.12471",
     "title": "AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization",
     "year": "2026",
-    "cosine": 0.6935,
+    "cosine": 0.6952,
     "cats": [
      "cs.CL"
+    ]
+   },
+   {
+    "id": "2506.20807",
+    "title": "GPU Kernel Scientist: An LLM-Driven Framework for Iterative Kernel Optimization",
+    "year": "2025",
+    "cosine": 0.6825,
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "cs.PF",
+     "cs.SE"
     ]
    },
    {
     "id": "2511.08083",
     "title": "HipKittens: Fast and Furious AMD Kernels",
     "year": "2025",
-    "cosine": 0.6776,
+    "cosine": 0.6785,
     "cats": [
      "cs.LG"
-    ]
-   },
-   {
-    "id": "2606.16497",
-    "title": "daVinci-kernel: Co-Evolving Skill Selection, Summarization, and Utilization via RL for GPU Kernel Optimization",
-    "year": "2026",
-    "cosine": 0.6724,
-    "cats": [
-     "cs.LG",
-     "cs.AI",
-     "cs.CL"
-    ]
-   },
-   {
-    "id": "2610.36576",
-    "title": "Less is more: learning what to profile for GPU kernel optimization",
-    "year": "2026",
-    "cosine": 0.6716,
-    "cats": [
-     "cs.LG",
-     "cs.AI"
-    ]
-   },
-   {
-    "id": "2611.14741",
-    "title": "Reconstructing Fine-grained Memory Reuse Structure in GPU Kernels",
-    "year": "2026",
-    "cosine": 0.6705,
-    "cats": [
-     "cs.DC",
-     "cs.PF",
-     "cs.PL"
     ]
    }
   ]
@@ -281,49 +280,50 @@
   "profile": "consumer_gpu_compute",
   "hits": [
    {
+    "id": "2112.05682",
+    "title": "Self-attention Does Not Need $O(n^2)$ Memory",
+    "year": "2021",
+    "cosine": 0.7368,
+    "cats": [
+     "cs.LG"
+    ]
+   },
+   {
+    "id": "2403.01643",
+    "title": "Cost-Effective Attention Mechanisms for Low Resource Settings: Necessity & Sufficiency of Linear Transformations",
+    "year": "2024",
+    "cosine": 0.7214,
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "cs.CL",
+     "cs.CV"
+    ]
+   },
+   {
     "id": "2101.05216",
     "title": "AttentionLite: Towards Efficient Self-Attention Models for Vision",
     "year": "2020",
-    "cosine": 0.7163,
+    "cosine": 0.7164,
     "cats": [
      "cs.CV",
      "cs.LG"
     ]
    },
    {
-    "id": "2505.00315",
-    "title": "Mixture of Sparse Attention: Content-Based Learnable Sparse Attention via Expert-Choice Routing",
+    "id": "2511.20102",
+    "title": "SSA: Sparse Sparse Attention by Aligning Full and Sparse Attention Outputs in Feature Space",
     "year": "2025",
-    "cosine": 0.7034,
-    "cats": [
-     "cs.LG",
-     "cs.CL"
-    ]
-   },
-   {
-    "id": "2502.08246",
-    "title": "Inference-time sparse attention with asymmetric indexing",
-    "year": "2025",
-    "cosine": 0.6843,
+    "cosine": 0.71,
     "cats": [
      "cs.CL"
     ]
    },
    {
-    "id": "2111.09714",
-    "title": "You Only Sample (Almost) Once: Linear Cost Self-Attention Via Bernoulli Sampling",
-    "year": "2021",
-    "cosine": 0.6802,
-    "cats": [
-     "cs.LG",
-     "cs.CL"
-    ]
-   },
-   {
-    "id": "2607.07953",
-    "title": "Linear Attention Architectures: Mechanisms, Trade-offs, and Cross-Layer Routing",
-    "year": "2026",
-    "cosine": 0.6799,
+    "id": "2201.12854",
+    "title": "Fast Monte-Carlo Approximation of the Attention Mechanism",
+    "year": "2022",
+    "cosine": 0.7055,
     "cats": [
      "cs.LG",
      "cs.AI"
@@ -339,57 +339,50 @@
     "id": "2210.13761",
     "title": "Streaming Parrotron for on-device speech-to-speech conversion",
     "year": "2022",
-    "cosine": 0.7962,
+    "cosine": 0.7965,
     "cats": [
      "eess.AS",
      "cs.SD"
     ]
    },
    {
-    "id": "2110.04656",
-    "title": "Streaming on-device detection of device directed speech from voice and touch-based invocation",
-    "year": "2021",
-    "cosine": 0.7215,
+    "id": "1811.06621",
+    "title": "Streaming End-to-end Speech Recognition For Mobile Devices",
+    "year": "2018",
+    "cosine": 0.7865,
     "cats": [
-     "cs.SD",
-     "cs.LG",
-     "eess.AS"
+     "cs.CL"
     ]
    },
    {
-    "id": "2611.14421",
-    "title": "Earlybird: Predictive Streaming Speech Recognition in 29M Parameters",
-    "year": "2026",
-    "cosine": 0.7142,
+    "id": "1603.03185",
+    "title": "Personalized Speech recognition on mobile devices",
+    "year": "2016",
+    "cosine": 0.7562,
     "cats": [
-     "cs.SD",
      "cs.CL",
+     "cs.LG",
+     "cs.SD"
+    ]
+   },
+   {
+    "id": "2412.11272",
+    "title": "WhisperFlow: speech foundation models in real time",
+    "year": "2024",
+    "cosine": 0.731,
+    "cats": [
+     "cs.SD",
      "eess.AS"
     ]
    },
    {
-    "id": "2009.04323",
-    "title": "VoiceFilter-Lite: Streaming Targeted Voice Separation for On-Device Speech Recognition",
+    "id": "2005.06720",
+    "title": "Streaming keyword spotting on mobile devices",
     "year": "2020",
-    "cosine": 0.7126,
+    "cosine": 0.7268,
     "cats": [
      "eess.AS",
-     "cs.LG",
-     "cs.SD",
-     "eess.SP",
-     "stat.ML"
-    ]
-   },
-   {
-    "id": "2410.03752",
-    "title": "Efficient Streaming LLM for Speech Recognition",
-    "year": "2024",
-    "cosine": 0.7049,
-    "cats": [
-     "cs.SD",
-     "cs.AI",
-     "cs.CL",
-     "eess.AS"
+     "cs.SD"
     ]
    }
   ]
@@ -399,10 +392,20 @@
   "profile": "agentic_intelligence",
   "hits": [
    {
+    "id": "2601.19935",
+    "title": "Mem2ActBench: A Benchmark for Evaluating Long-Term Memory Utilization in Task-Oriented Autonomous Agents",
+    "year": "2026",
+    "cosine": 0.7258,
+    "cats": [
+     "cs.CL",
+     "cs.AI"
+    ]
+   },
+   {
     "id": "2611.20230",
     "title": "A Matrix with Steps: An Episodic and Procedural Memory Method for Tool-Using Agents and Robots",
     "year": "2026",
-    "cosine": 0.7068,
+    "cosine": 0.7063,
     "cats": [
      "cs.AI"
     ]
@@ -411,7 +414,16 @@
     "id": "2610.26554",
     "title": "BetaMem: Learning to Remember a Changing World for Embodied Agents",
     "year": "2026",
-    "cosine": 0.704,
+    "cosine": 0.7043,
+    "cats": [
+     "cs.AI"
+    ]
+   },
+   {
+    "id": "2606.06787",
+    "title": "AdMem: Advanced Memory for Task-solving Agents",
+    "year": "2026",
+    "cosine": 0.6996,
     "cats": [
      "cs.AI"
     ]
@@ -420,28 +432,10 @@
     "id": "2602.06052",
     "title": "A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents",
     "year": "2026",
-    "cosine": 0.6927,
+    "cosine": 0.6923,
     "cats": [
      "cs.CL",
      "cs.AI"
-    ]
-   },
-   {
-    "id": "2608.22533",
-    "title": "CONTRAMEM: Learning Self-Evolving Procedural Memory from Contrasting Multi-Model Trajectories",
-    "year": "2026",
-    "cosine": 0.6755,
-    "cats": [
-     "cs.AI"
-    ]
-   },
-   {
-    "id": "2605.12493",
-    "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
-    "year": "2026",
-    "cosine": 0.6698,
-    "cats": [
-     "cs.CL"
     ]
    }
   ]

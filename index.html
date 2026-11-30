@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Structure in 200,002 arXiv abstracts — arxiv-mine</title>
-<meta name="description" content="Cross-field twins, research gaps and concept drift found by embedding 200,002 arXiv abstracts on a single AMD BC-250.">
+<title>Structure in 399,994 arXiv abstracts — arxiv-mine</title>
+<meta name="description" content="Cross-field twins, research gaps and concept drift found by embedding 399,994 arXiv abstracts on a single AMD BC-250.">
 <link rel="alternate" type="application/json" href="data/findings.json" title="findings.json">
 <style>
 :root {
@@ -81,17 +81,17 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
 <body>
 <main>
   <div class="kicker">arxiv-mine · embedding structure · 30 November 2026</div>
-  <h1>Structure in 200,002 arXiv abstracts</h1>
+  <h1>Structure in 399,994 arXiv abstracts</h1>
   <p class="lede">Every paper below was found by cosine similarity in a 1,024-dimensional
   Qwen3-Embedding space built on a single AMD BC-250. No citations, no keywords, no
-  hand-labelling — only the geometry of 200,002 title-and-abstract vectors drawn from
+  hand-labelling — only the geometry of 399,994 title-and-abstract vectors drawn from
   3,257,823 arXiv records.</p>
 
   <div class="strip">
-    <div><b>200,002</b>vectors sampled</div>
-    <div><b>208,056</b>abstracts embedded (23.3% of tier 1+2)</div>
-    <div><b>133</b>clusters</div>
-    <div><b>0.273</b>mean random-pair cosine</div>
+    <div><b>399,994</b>vectors sampled</div>
+    <div><b>892,504</b>abstracts embedded (100.0% of tier 1+2)</div>
+    <div><b>160</b>clusters</div>
+    <div><b>0.266</b>mean random-pair cosine</div>
   </div>
 
   <section id="twins">
@@ -114,6 +114,66 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
       </div>
     </article>
     <article class="twin">
+      <div class="cos" title="cosine similarity">0.962</div>
+      <div class="pair">
+        <div class="half">
+          <div class="meta">2023 · <span class="tag">eess.SP</span></div>
+          <h3><a href="https://arxiv.org/abs/2307.08562">Interferometric single-pixel imaging with a multicore fiber</a></h3>
+          <p>Lensless illumination single-pixel imaging with a multicore fiber (MCF) is a computational imaging technique that enables potential endoscopic observations of biological samples at cellular scale. In this work, we show that this technique i…</p>
+        </div>
+        <div class="half">
+          <div class="meta">2023 · <span class="tag">cs.IT</span><span class="tag">eess.IV</span><span class="tag">math.IT</span><span class="tag">physics.optics</span></div>
+          <h3><a href="https://arxiv.org/abs/2306.12698">Interferometric lensless imaging: rank-one projections of image frequencies with speckle illuminations</a></h3>
+          <p>Lensless illumination single-pixel imaging with a multicore fiber (MCF) is a computational imaging technique that enables potential endoscopic observations of biological samples at cellular scale. In this work, we show that this technique i…</p>
+        </div>
+      </div>
+    </article>
+    <article class="twin">
+      <div class="cos" title="cosine similarity">0.959</div>
+      <div class="pair">
+        <div class="half">
+          <div class="meta">2023 · <span class="tag">cs.NE</span></div>
+          <h3><a href="https://arxiv.org/abs/2311.10411">On exploiting the synaptic interaction properties to obtain frequency-specific neurons</a></h3>
+          <p>Energy consumption remains the main limiting factors in many IoT applications. In particular, micro-controllers consume far too much power. In order to overcome this problem, new circuit designs have been proposed and the use of spiking neu…</p>
+        </div>
+        <div class="half">
+          <div class="meta">2023 · <span class="tag">eess.SP</span></div>
+          <h3><a href="https://arxiv.org/abs/2310.15635">Exploitation des propri{\&#x27;e}t{\&#x27;e}s de saturation synaptique pour obtenir un neurone {\`a} fr{\&#x27;e}quence sp{\&#x27;e}cifique</a></h3>
+          <p>Energy consumption remains the main limiting factors in many promising IoT applications. In particular, micro-controllers consume far too much power. In order to overcome this problem, new circuit designs have been proposed and the use of s…</p>
+        </div>
+      </div>
+    </article>
+    <article class="twin">
+      <div class="cos" title="cosine similarity">0.953</div>
+      <div class="pair">
+        <div class="half">
+          <div class="meta">2023 · <span class="tag">cs.NE</span></div>
+          <h3><a href="https://arxiv.org/abs/2311.13609">An Analysis on the Effects of Evolving the Monte Carlo Tree Search Upper Confidence for Trees Selection Policy on Unimodal, Multimodal and Deceptive Landscapes</a></h3>
+          <p>Monte Carlo Tree Search (MCTS) is a best-first sampling method employed in the search for optimal decisions. The effectiveness of MCTS relies on the construction of its statistical tree, with the selection policy playing a crucial role. A s…</p>
+        </div>
+        <div class="half">
+          <div class="meta">2023 · <span class="tag">cs.AI</span></div>
+          <h3><a href="https://arxiv.org/abs/2302.03352">Towards Understanding the Effects of Evolving the MCTS UCT Selection Policy</a></h3>
+          <p>Monte Carlo Tree Search (MCTS) is a sampling best-first method to search for optimal decisions. The success of MCTS depends heavily on how the MCTS statistical tree is built and the selection policy plays a fundamental role in this. A parti…</p>
+        </div>
+      </div>
+    </article>
+    <article class="twin">
+      <div class="cos" title="cosine similarity">0.950</div>
+      <div class="pair">
+        <div class="half">
+          <div class="meta">2026 · <span class="tag">cs.AR</span></div>
+          <h3><a href="https://arxiv.org/abs/2611.11823">AscSpMM: Efficient SpMM on Ascend NPUs via Pipelined Vector-Cube Collaboration</a></h3>
+          <p>Neural processing units (NPUs) provide high compute density and energy efficiency through specialized matrix engines and software-managed on-chip memory. However, their libraries primarily target dense computation. Sparse matrix-dense matri…</p>
+        </div>
+        <div class="half">
+          <div class="meta">2026 · <span class="tag">cs.DB</span><span class="tag">cs.DC</span></div>
+          <h3><a href="https://arxiv.org/abs/2611.01936">Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs</a></h3>
+          <p>Sparse Matrix-Dense Matrix Multiplication (SpMM) is a fundamental kernel in graph neural networks and scientific computing, yet its optimization on Ascend NPUs remains largely unexplored. The physically decoupled Cube/Vector architecture an…</p>
+        </div>
+      </div>
+    </article>
+    <article class="twin">
       <div class="cos" title="cosine similarity">0.947</div>
       <div class="pair">
         <div class="half">
@@ -129,17 +189,17 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
       </div>
     </article>
     <article class="twin">
-      <div class="cos" title="cosine similarity">0.943</div>
+      <div class="cos" title="cosine similarity">0.939</div>
       <div class="pair">
         <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.CL</span></div>
-          <h3><a href="https://arxiv.org/abs/2609.01798">How Do Prompt Variations Affect Energy Consumption in On-Device LLMs?</a></h3>
-          <p>Large language models (LLMs) are increasingly deployed on mobile devices, making energy efficiency a key deployment constraint, yet the energy impact of prompt design remains underexplored. This paper aims to understand how two prompt prope…</p>
+          <div class="meta">2021 · <span class="tag">cs.AI</span><span class="tag">cs.CC</span><span class="tag">cs.DM</span></div>
+          <h3><a href="https://arxiv.org/abs/2110.15757">On Structural Parameterizations of the Offensive Alliance Problem</a></h3>
+          <p>The Offensive Alliance problem has been studied extensively during the last twenty years. A set $S\subseteq V$ of vertices is an offensive alliance in an undirected graph $G=(V,E)$ if each $v\in N(S)$ has at least as many neighbours in $S$ …</p>
         </div>
         <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.AI</span><span class="tag">cs.NI</span></div>
-          <h3><a href="https://arxiv.org/abs/2607.22568">Keyword Matters: Unveiling the Energy Sensitivity of On-Device LLM Prompting</a></h3>
-          <p>Large Language Models (LLMs) are increasingly deployed on mobile and embedded devices to improve privacy and reduce network latency. Yet on-device inference faces a fundamental constraint: high energy consumption on battery-powered, resourc…</p>
+          <div class="meta">2022 · <span class="tag">cs.DS</span></div>
+          <h3><a href="https://arxiv.org/abs/2208.02992">Offensive Alliances in Graphs</a></h3>
+          <p>A set $S\subseteq V$ of vertices is an offensive alliance in an undirected graph $G=(V,E)$ if each $v\in N(S)$ has at least as many neighbours in $S$ as it has neighbours (including itself) not in $S$. We study the classical and parameteriz…</p>
         </div>
       </div>
     </article>
@@ -148,133 +208,73 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
       <div class="pair">
         <div class="half">
           <div class="meta">2026 · <span class="tag">cs.AI</span></div>
-          <h3><a href="https://arxiv.org/abs/2610.41165">LLM Detoxification via Transition-Aware Reward-Guided Representation Sampling</a></h3>
-          <p>Large Language Models (LLMs) can generate toxic content, motivating effective test-time detoxification. Existing representation steering methods often rely on static or coarse interventions and provide imprecise guidance because they inadeq…</p>
-        </div>
-        <div class="half">
-          <div class="meta">2025 · <span class="tag">cs.CL</span></div>
-          <h3><a href="https://arxiv.org/abs/2510.01243">Detoxifying Large Language Models via Autoregressive Reward Guided Representation Editing</a></h3>
-          <p>Large Language Models (LLMs) have demonstrated impressive performance across various tasks, yet they remain vulnerable to generating toxic content, necessitating detoxification strategies to ensure safe and responsible deployment. Test-time…</p>
-        </div>
-      </div>
-    </article>
-    <article class="twin">
-      <div class="cos" title="cosine similarity">0.936</div>
-      <div class="pair">
-        <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.AI</span><span class="tag">eess.SP</span></div>
-          <h3><a href="https://arxiv.org/abs/2604.05165">Learning to Focus: CSI-Free Hierarchical MARL for Reconfigurable Reflectors</a></h3>
-          <p>Reconfigurable Intelligent Surfaces (RIS) have the potential to engineer smart radio environments for next-generation millimeter-wave (mmWave) networks. However, the prohibitive computational overhead of Channel State Information (CSI) esti…</p>
-        </div>
-        <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.LG</span></div>
-          <h3><a href="https://arxiv.org/abs/2603.07370">Learning to Reflect: Hierarchical Multi-Agent Reinforcement Learning for CSI-Free mmWave Beam-Focusing</a></h3>
-          <p>Reconfigurable Intelligent Surfaces promise to transform wireless environments, yet practical deployment is hindered by the prohibitive overhead of Channel State Information (CSI) estimation and the dimensionality explosion inherent in cent…</p>
-        </div>
-      </div>
-    </article>
-    <article class="twin">
-      <div class="cos" title="cosine similarity">0.926</div>
-      <div class="pair">
-        <div class="half">
-          <div class="meta">2025 · <span class="tag">cs.LG</span></div>
-          <h3><a href="https://arxiv.org/abs/2505.24773">AFLoRA: Adaptive Federated Fine-Tuning of Large Language Models with Resource-Aware Low-Rank Adaption</a></h3>
-          <p>Federated fine-tuning has emerged as a promising approach to adapt foundation models to downstream tasks using decentralized data. However, real-world deployment remains challenging due to the high computational and communication demands of…</p>
-        </div>
-        <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.DC</span></div>
-          <h3><a href="https://arxiv.org/abs/2602.16936">Heterogeneous Federated Fine-Tuning with Parallel One-Rank Adaptation</a></h3>
-          <p>Large Language Models (LLMs) have demonstrated remarkable effectiveness in adapting to downstream tasks through fine-tuning. Federated Learning (FL) extends this capability by enabling collaborative fine-tuning across distributed clients us…</p>
-        </div>
-      </div>
-    </article>
-    <article class="twin">
-      <div class="cos" title="cosine similarity">0.919</div>
-      <div class="pair">
-        <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.OS</span><span class="tag">cs.PF</span></div>
-          <h3><a href="https://arxiv.org/abs/2608.14376">CoRun: Padding is Simple and Efficient for Deterministic LLM Inference</a></h3>
-          <p>Despite fixed sampling parameters and random seeds, Large Language Model (LLM) inference exhibits output inconsistency, which undermines downstream tasks such as model evaluation and reinforcement learning. A major source of this nondetermi…</p>
-        </div>
-        <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.AI</span><span class="tag">cs.DC</span><span class="tag">cs.LG</span></div>
-          <h3><a href="https://arxiv.org/abs/2601.17768">LLM-42: Enabling Determinism in LLM Inference with Verified Speculation</a></h3>
-          <p>In LLM inference, the same prompt may yield different outputs across different runs. At the system level, this non-determinism arises from floating-point non-associativity combined with dynamic batching and GPU kernels whose reduction order…</p>
-        </div>
-      </div>
-    </article>
-    <article class="twin">
-      <div class="cos" title="cosine similarity">0.919</div>
-      <div class="pair">
-        <div class="half">
-          <div class="meta">2022 · <span class="tag">cs.CL</span><span class="tag">cs.MM</span><span class="tag">cs.SD</span><span class="tag">eess.AS</span></div>
-          <h3><a href="https://arxiv.org/abs/2207.05692">Lip-Listening: Mixing Senses to Understand Lips using Cross Modality Knowledge Distillation for Word-Based Models</a></h3>
-          <p>In this work, we propose a technique to transfer speech recognition capabilities from audio speech recognition systems to visual speech recognizers, where our goal is to utilize audio data during lipreading model training. Impressive progre…</p>
-        </div>
-        <div class="half">
-          <div class="meta">2021 · <span class="tag">cs.AI</span><span class="tag">cs.CV</span></div>
-          <h3><a href="https://arxiv.org/abs/2108.03543">Spatio-Temporal Attention Mechanism and Knowledge Distillation for Lip Reading</a></h3>
-          <p>Despite the advancement in the domain of audio and audio-visual speech recognition, visual speech recognition systems are still quite under-explored due to the visual ambiguity of some phonemes. In this work, we propose a new lip-reading mo…</p>
-        </div>
-      </div>
-    </article>
-    <article class="twin">
-      <div class="cos" title="cosine similarity">0.918</div>
-      <div class="pair">
-        <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.CL</span></div>
-          <h3><a href="https://arxiv.org/abs/2606.02502">CRAM: Centroid-Routing and Adaptive MoE for Multimodal Continual Instruction Tuning</a></h3>
-          <p>Multimodal Large Language Models (MLLMs) unify heterogeneous vision-language tasks under a shared generative framework via instruction tuning, yet real-world deployment demands continuous capability expansion, making Multimodal Continual In…</p>
-        </div>
-        <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.AI</span><span class="tag">cs.LG</span></div>
-          <h3><a href="https://arxiv.org/abs/2602.01990">SAME: Stabilized Mixture-of-Experts for Multimodal Continual Instruction Tuning</a></h3>
-          <p>Multimodal Large Language Models (MLLMs) achieve strong performance through instruction tuning, but real-world deployment requires them to continually expand their capabilities, making Multimodal Continual Instruction Tuning (MCIT) essentia…</p>
-        </div>
-      </div>
-    </article>
-    <article class="twin">
-      <div class="cos" title="cosine similarity">0.914</div>
-      <div class="pair">
-        <div class="half">
-          <div class="meta">2025 · <span class="tag">cs.DC</span></div>
-          <h3><a href="https://arxiv.org/abs/2510.10302">SP-MoE: Speculative Decoding and Prefetching for Accelerating MoE-based Model Inference</a></h3>
-          <p>The Mixture-of-Experts (MoE) architecture has been widely adopted in large language models (LLMs) to reduce computation cost through model sparsity. Employing speculative decoding (SD) can further accelerate MoE inference by drafting multip…</p>
-        </div>
-        <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.AR</span></div>
-          <h3><a href="https://arxiv.org/abs/2608.21240">SPICE: Speculative Prefetching with Low-Rank Expert Surrogates and Heterogeneous Orchestration for MoE Inference Acceleration</a></h3>
-          <p>Mixture-of-Experts (MoE) models are increasingly used in LLMs because sparse activation decouples model capacity from compute cost. However, the large expert parameter footprint often exceeds GPU memory capacity, making inference latency do…</p>
-        </div>
-      </div>
-    </article>
-    <article class="twin">
-      <div class="cos" title="cosine similarity">0.914</div>
-      <div class="pair">
-        <div class="half">
-          <div class="meta">2025 · <span class="tag">cs.CR</span><span class="tag">cs.CV</span><span class="tag">cs.MM</span></div>
-          <h3><a href="https://arxiv.org/abs/2508.05658">Universally Unfiltered and Unseen:Input-Agnostic Multimodal Jailbreaks against Text-to-Image Model Safeguards</a></h3>
-          <p>Various (text) prompt filters and (image) safety checkers have been implemented to mitigate the misuse of Text-to-Image (T2I) models in creating Not-Safe-For-Work (NSFW) content. In order to expose potential security vulnerabilities of such…</p>
+          <h3><a href="https://arxiv.org/abs/2608.30652">PyKEEN-NSX: A Modular Framework for Static, Dynamic and Schema-Aware Negative Sampling in PyKEEN</a></h3>
+          <p>Embedding methods have become popular due to their scalability on link prediction and/or triple classification tasks on Knowledge Graphs (KGs). Embedding models are trained relying on both positive and negative samples of triples. However, …</p>
         </div>
         <div class="half">
           <div class="meta">2025 · <span class="tag">cs.LG</span></div>
-          <h3><a href="https://arxiv.org/abs/2505.18979">Dynamic Optimization and Safety Indicator Injection for Jailbreaking Text-to-Image Models with Multimodal Safety Filters</a></h3>
-          <p>Text-to-image (T2I) models can generate not-safe-for-work (NSFW) content, motivating multi-stage safety pipelines with both text and image filters. Newer LLM-based filters detect latent intent beyond keywords, making token-level perturbatio…</p>
+          <h3><a href="https://arxiv.org/abs/2508.05587">Enhancing PyKEEN with Multiple Negative Sampling Solutions for Knowledge Graph Embedding Models</a></h3>
+          <p>Embedding methods have become popular due to their scalability on link prediction and/or triple classification tasks on Knowledge Graphs. Embedding models are trained relying on both positive and negative samples of triples. However, in the…</p>
         </div>
       </div>
     </article>
     <article class="twin">
-      <div class="cos" title="cosine similarity">0.914</div>
+      <div class="cos" title="cosine similarity">0.932</div>
       <div class="pair">
         <div class="half">
-          <div class="meta">2026 · <span class="tag">cs.AI</span></div>
-          <h3><a href="https://arxiv.org/abs/2611.00171">Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies</a></h3>
-          <p>Text-to-SQL systems translate natural language questions into executable SQL queries, democratizing access to relational data. Early approaches relied on handcrafted rules and template matching, while subsequent neural methods introduced en…</p>
+          <div class="meta">2020 · <span class="tag">cs.LG</span><span class="tag">stat.ML</span></div>
+          <h3><a href="https://arxiv.org/abs/2008.12595">Dynamical Variational Autoencoders: A Comprehensive Review</a></h3>
+          <p>Variational autoencoders (VAEs) are powerful deep generative models widely used to represent high-dimensional complex data through a low-dimensional latent space learned in an unsupervised manner. In the original VAE model, the input data v…</p>
         </div>
+        <div class="half">
+          <div class="meta">2021 · <span class="tag">cs.SD</span><span class="tag">eess.AS</span></div>
+          <h3><a href="https://arxiv.org/abs/2106.06500">A Benchmark of Dynamical Variational Autoencoders applied to Speech Spectrogram Modeling</a></h3>
+          <p>The Variational Autoencoder (VAE) is a powerful deep generative model that is now extensively used to represent high-dimensional complex data via a low-dimensional latent space learned in an unsupervised manner. In the original VAE model, i…</p>
+        </div>
+      </div>
+    </article>
+    <article class="twin">
+      <div class="cos" title="cosine similarity">0.932</div>
+      <div class="pair">
+        <div class="half">
+          <div class="meta">2017 · <span class="tag">cs.CL</span><span class="tag">cs.LG</span><span class="tag">cs.NE</span></div>
+          <h3><a href="https://arxiv.org/abs/1711.02799">Fidelity-Weighted Learning</a></h3>
+          <p>Training deep neural networks requires many training samples, but in practice training labels are expensive to obtain and may be of varying quality, as some may be from trusted expert labelers while others might be from heuristics or other …</p>
+        </div>
+        <div class="half">
+          <div class="meta">2018 · <span class="tag">cs.AI</span><span class="tag">cs.IR</span></div>
+          <h3><a href="https://arxiv.org/abs/1806.08694">Learning to Rank from Samples of Variable Quality</a></h3>
+          <p>Training deep neural networks requires many training samples, but in practice, training labels are expensive to obtain and may be of varying quality, as some may be from trusted expert labelers while others might be from heuristics or other…</p>
+        </div>
+      </div>
+    </article>
+    <article class="twin">
+      <div class="cos" title="cosine similarity">0.929</div>
+      <div class="pair">
+        <div class="half">
+          <div class="meta">2024 · <span class="tag">cs.CL</span></div>
+          <h3><a href="https://arxiv.org/abs/2402.13253">BiMediX: Bilingual Medical Mixture of Experts LLM</a></h3>
+          <p>In this paper, we introduce BiMediX, the first bilingual medical mixture of experts LLM designed for seamless interaction in both English and Arabic. Our model facilitates a wide range of medical interactions in English and Arabic, includin…</p>
+        </div>
+        <div class="half">
+          <div class="meta">2024 · <span class="tag">cs.CV</span></div>
+          <h3><a href="https://arxiv.org/abs/2412.07769">BiMediX2: Bio-Medical EXpert LMM for Diverse Medical Modalities</a></h3>
+          <p>We introduce BiMediX2, a bilingual (Arabic-English) Bio-Medical EXpert Large Multimodal Model that supports text-based and image-based medical interactions. It enables multi-turn conversation in Arabic and English and supports diverse medic…</p>
+        </div>
+      </div>
+    </article>
+    <article class="twin">
+      <div class="cos" title="cosine similarity">0.928</div>
+      <div class="pair">
         <div class="half">
           <div class="meta">2025 · <span class="tag">cs.CL</span><span class="tag">cs.IR</span></div>
           <h3><a href="https://arxiv.org/abs/2505.23838">Exploring the Landscape of Text-to-SQL with Large Language Models: Progresses, Challenges and Opportunities</a></h3>
           <p>Converting natural language (NL) questions into SQL queries, referred to as Text-to-SQL, has emerged as a pivotal technology for facilitating access to relational databases, especially for users without SQL knowledge. Recent progress in lar…</p>
+        </div>
+        <div class="half">
+          <div class="meta">2024 · <span class="tag">cs.DB</span></div>
+          <h3><a href="https://arxiv.org/abs/2410.06011">Large Language Model Enhanced Text-to-SQL Generation: A Survey</a></h3>
+          <p>Text-to-SQL translates natural language queries into Structured Query Language (SQL) commands, enabling users to interact with databases using natural language. Essentially, the text-to-SQL task is a text generation task, and its developmen…</p>
         </div>
       </div>
     </article>
@@ -284,52 +284,100 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
     <div class="shead"><span class="num">02</span><h2>Research gaps</h2>
       <p>cluster pairs whose centroids are similar but whose papers almost never cross-link</p></div>
     <article class="gap">
+      <div class="gaphead"><span class="sim">0.46</span>
+        <span class="muted">similarity · 1 cross-links (0.1% of members)</span></div>
+      <div class="gapcols">
+      <div class="cluster">
+        <div class="meta">A · cs.CL · 656 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2605.24919">MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2602.11166">Small Updates, Big Doubts: Does Parameter-Efficient Fine-tuning Enhance Hallucination Detection ?</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2605.24137">Empirical Analysis and Detection of Hallucinations in LLM-Generated Bug Report Summaries</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2601.03052">Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph</a> <span class="yr">2026</span></li></ul>
+      </div>
+      <div class="cluster">
+        <div class="meta">B · cs.CL · 687 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2512.21911">Accelerate Speculative Decoding with Sparse Computation in Verification</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2610.30066">Looped Uniform Diffusion Language Models</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2609.01807">SPD: Single Pass Decoding for Generative Reranking</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2509.20416">FastEagle: Cascaded Drafting for Accelerating Speculative Decoding</a> <span class="yr">2025</span></li></ul>
+      </div></div>
+    </article><article class="gap">
+      <div class="gaphead"><span class="sim">0.50</span>
+        <span class="muted">similarity · 38 cross-links (1.3% of members)</span></div>
+      <div class="gapcols">
+      <div class="cluster">
+        <div class="meta">A · cs.CL · 656 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2605.24919">MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2602.11166">Small Updates, Big Doubts: Does Parameter-Efficient Fine-tuning Enhance Hallucination Detection ?</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2605.24137">Empirical Analysis and Detection of Hallucinations in LLM-Generated Bug Report Summaries</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2601.03052">Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph</a> <span class="yr">2026</span></li></ul>
+      </div>
+      <div class="cluster">
+        <div class="meta">B · cs.CL · 2,270 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2512.01970">Atomic Skills are the Prerequisite: When Reinforcement Learning Synthesizes Compositional Reasoning, and When It Only Amplifies</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2504.00829">How Difficulty-Aware Staged Reinforcement Learning Enhances LLMs&#x27; Reasoning Capabilities: A Preliminary Experimental Study</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2504.06650">ThoughtProbe: Classifier-Guided Thought Space Exploration Leveraging LLM Intrinsic Reasoning</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2503.16419">Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models</a> <span class="yr">2025</span></li></ul>
+      </div></div>
+    </article><article class="gap">
+      <div class="gaphead"><span class="sim">0.46</span>
+        <span class="muted">similarity · 10 cross-links (0.7% of members)</span></div>
+      <div class="gapcols">
+      <div class="cluster">
+        <div class="meta">A · cs.CL · 656 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2605.24919">MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2602.11166">Small Updates, Big Doubts: Does Parameter-Efficient Fine-tuning Enhance Hallucination Detection ?</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2605.24137">Empirical Analysis and Detection of Hallucinations in LLM-Generated Bug Report Summaries</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2601.03052">Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph</a> <span class="yr">2026</span></li></ul>
+      </div>
+      <div class="cluster">
+        <div class="meta">B · cs.CL · 816 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2411.00154">Scaling Up Membership Inference: When and How Attacks Succeed on Large Language Models</a> <span class="yr">2024</span></li><li><a href="https://arxiv.org/abs/2303.02242">TrojText: Test-time Invisible Textual Trojan Insertion</a> <span class="yr">2023</span></li><li><a href="https://arxiv.org/abs/2503.08716">AuthorMist: Evading AI Text Detectors with Reinforcement Learning</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2505.01484">LLM Watermarking Using Mixtures and Statistical-to-Computational Gaps</a> <span class="yr">2025</span></li></ul>
+      </div></div>
+    </article><article class="gap">
       <div class="gaphead"><span class="sim">0.47</span>
-        <span class="muted">similarity · 59 cross-links (2.7% of members)</span></div>
+        <span class="muted">similarity · 19 cross-links (0.9% of members)</span></div>
       <div class="gapcols">
       <div class="cluster">
-        <div class="meta">A · cs.LG · 1,067 papers</div>
-        <ul class="plain"><li><a href="https://arxiv.org/abs/2512.20291">Mixture-of-Experts with Gradient Conflict-Driven Subspace Topology Pruning for Emergent Modularity</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2610.37375">Agent-Conditioned Routing: Diverse Reasoning Paths Within One Frozen Model</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2610.37386">Channel Selection for Mixture-of-Experts Decoding Needs No Calibration Data</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2606.21868">WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware</a> <span class="yr">2026</span></li></ul>
+        <div class="meta">A · cs.CL · 687 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2512.21911">Accelerate Speculative Decoding with Sparse Computation in Verification</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2610.30066">Looped Uniform Diffusion Language Models</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2609.01807">SPD: Single Pass Decoding for Generative Reranking</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2509.20416">FastEagle: Cascaded Drafting for Accelerating Speculative Decoding</a> <span class="yr">2025</span></li></ul>
       </div>
       <div class="cluster">
-        <div class="meta">B · cs.LG · 1,117 papers</div>
-        <ul class="plain"><li><a href="https://arxiv.org/abs/2609.29397">Baseline Shape Decides the Verdict: A Controlled Re-Examination of Ternary Language Models at 60K Parameters</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2603.04005">Training-Free Rate-Distortion-Perception Traversal With Diffusion</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2503.07657">SplitQuantV2: Enhancing Low-Bit Quantization of LLMs Without GPUs</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2604.04722">Don&#x27;t Waste Bits! Adaptive KV-Cache Quantization for Lightweight On-Device LLMs</a> <span class="yr">2026</span></li></ul>
+        <div class="meta">B · cs.LG · 1,346 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2209.01019">On Quantizing Implicit Neural Representations</a> <span class="yr">2022</span></li><li><a href="https://arxiv.org/abs/2209.06383">Analysis of Quantization on MLP-based Vision Models</a> <span class="yr">2022</span></li><li><a href="https://arxiv.org/abs/2610.22179">LCT: Losslessly Compressed Tensors with GPU friendly execution for Training</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2202.00441">Few-Bit Backward: Quantized Gradients of Activation Functions for Memory Footprint Reduction</a> <span class="yr">2022</span></li></ul>
       </div></div>
     </article><article class="gap">
-      <div class="gaphead"><span class="sim">0.49</span>
-        <span class="muted">similarity · 219 cross-links (5.3% of members)</span></div>
+      <div class="gaphead"><span class="sim">0.47</span>
+        <span class="muted">similarity · 34 cross-links (1.2% of members)</span></div>
       <div class="gapcols">
       <div class="cluster">
-        <div class="meta">A · cs.LG · 1,067 papers</div>
-        <ul class="plain"><li><a href="https://arxiv.org/abs/2512.20291">Mixture-of-Experts with Gradient Conflict-Driven Subspace Topology Pruning for Emergent Modularity</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2610.37375">Agent-Conditioned Routing: Diverse Reasoning Paths Within One Frozen Model</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2610.37386">Channel Selection for Mixture-of-Experts Decoding Needs No Calibration Data</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2606.21868">WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware</a> <span class="yr">2026</span></li></ul>
+        <div class="meta">A · cs.CL · 656 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2605.24919">MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2602.11166">Small Updates, Big Doubts: Does Parameter-Efficient Fine-tuning Enhance Hallucination Detection ?</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2605.24137">Empirical Analysis and Detection of Hallucinations in LLM-Generated Bug Report Summaries</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2601.03052">Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph</a> <span class="yr">2026</span></li></ul>
       </div>
       <div class="cluster">
-        <div class="meta">B · cs.CL · 3,096 papers</div>
-        <ul class="plain"><li><a href="https://arxiv.org/abs/2611.16321">From Large Language Models to Efficient System One Models via Adaptive Computation</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2512.21911">Accelerate Speculative Decoding with Sparse Computation in Verification</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2512.15653">Characterizing Mamba&#x27;s Selective Memory using Auto-Encoders</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2611.02529">Tune the Baseline First: Most of Muon&#x27;s Scaled Weight Decay Gain Is a Tuning Gap, but Its Small Real Advantage Grows With Model Size</a> <span class="yr">2026</span></li></ul>
+        <div class="meta">B · cs.CL · 2,279 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2609.26942">Recognized but Not Produced: A Generation Benchmark for Culturally Specific Kinship Terms</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2605.25998">Causal methods for LLM development and evaluation</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2603.04161">Traces of Social Competence in Large Language Models</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2505.11189">Can Global XAI Methods Reveal Injected Behaviours in LLMs? SHAP vs Rule Extraction vs RuleSHAP</a> <span class="yr">2025</span></li></ul>
       </div></div>
     </article><article class="gap">
-      <div class="gaphead"><span class="sim">0.49</span>
-        <span class="muted">similarity · 158 cross-links (6.0% of members)</span></div>
+      <div class="gaphead"><span class="sim">0.47</span>
+        <span class="muted">similarity · 32 cross-links (1.2% of members)</span></div>
       <div class="gapcols">
       <div class="cluster">
-        <div class="meta">A · cs.LG · 1,554 papers</div>
-        <ul class="plain"><li><a href="https://arxiv.org/abs/2606.06920">The Fine-Tuning Trap: Evaluating Negative Transfer and the Role of PEFT in Sub-1B Mathematical Reasoning</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2503.23362">Mixture of Routers</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2611.14397">A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2602.07263">tLoRA: Efficient Multi-LoRA Training with Elastic Shared Super-Models</a> <span class="yr">2026</span></li></ul>
+        <div class="meta">A · cs.CL · 656 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2605.24919">MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2602.11166">Small Updates, Big Doubts: Does Parameter-Efficient Fine-tuning Enhance Hallucination Detection ?</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2605.24137">Empirical Analysis and Detection of Hallucinations in LLM-Generated Bug Report Summaries</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2601.03052">Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph</a> <span class="yr">2026</span></li></ul>
       </div>
       <div class="cluster">
-        <div class="meta">B · cs.LG · 1,067 papers</div>
-        <ul class="plain"><li><a href="https://arxiv.org/abs/2512.20291">Mixture-of-Experts with Gradient Conflict-Driven Subspace Topology Pruning for Emergent Modularity</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2610.37375">Agent-Conditioned Routing: Diverse Reasoning Paths Within One Frozen Model</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2610.37386">Channel Selection for Mixture-of-Experts Decoding Needs No Calibration Data</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2606.21868">WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware</a> <span class="yr">2026</span></li></ul>
+        <div class="meta">B · cs.CL · 1,923 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2610.12114">Universal Textual Teaching for LLMs</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2405.17587">RAGSys: Item-Cold-Start Recommender as RAG System</a> <span class="yr">2024</span></li><li><a href="https://arxiv.org/abs/2307.03897">Answering Ambiguous Questions via Iterative Prompting</a> <span class="yr">2023</span></li><li><a href="https://arxiv.org/abs/2305.09955">Knowledge Card: Filling LLMs&#x27; Knowledge Gaps with Plug-in Specialized Language Models</a> <span class="yr">2023</span></li></ul>
       </div></div>
     </article><article class="gap">
-      <div class="gaphead"><span class="sim">0.49</span>
-        <span class="muted">similarity · 211 cross-links (7.9% of members)</span></div>
+      <div class="gaphead"><span class="sim">0.48</span>
+        <span class="muted">similarity · 38 cross-links (1.4% of members)</span></div>
       <div class="gapcols">
       <div class="cluster">
-        <div class="meta">A · cs.LG · 1,554 papers</div>
-        <ul class="plain"><li><a href="https://arxiv.org/abs/2606.06920">The Fine-Tuning Trap: Evaluating Negative Transfer and the Role of PEFT in Sub-1B Mathematical Reasoning</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2503.23362">Mixture of Routers</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2611.14397">A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2602.07263">tLoRA: Efficient Multi-LoRA Training with Elastic Shared Super-Models</a> <span class="yr">2026</span></li></ul>
+        <div class="meta">A · cs.CL · 656 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2605.24919">MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2602.11166">Small Updates, Big Doubts: Does Parameter-Efficient Fine-tuning Enhance Hallucination Detection ?</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2605.24137">Empirical Analysis and Detection of Hallucinations in LLM-Generated Bug Report Summaries</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2601.03052">Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph</a> <span class="yr">2026</span></li></ul>
       </div>
       <div class="cluster">
-        <div class="meta">B · cs.LG · 1,117 papers</div>
-        <ul class="plain"><li><a href="https://arxiv.org/abs/2609.29397">Baseline Shape Decides the Verdict: A Controlled Re-Examination of Ternary Language Models at 60K Parameters</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2603.04005">Training-Free Rate-Distortion-Perception Traversal With Diffusion</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2503.07657">SplitQuantV2: Enhancing Low-Bit Quantization of LLMs Without GPUs</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2604.04722">Don&#x27;t Waste Bits! Adaptive KV-Cache Quantization for Lightweight On-Device LLMs</a> <span class="yr">2026</span></li></ul>
+        <div class="meta">B · cs.CL · 2,019 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2610.29927">Your Benchmark Is an Empirical Measure Over Difficulty</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2609.25352">SSP-Bench: A Hybrid Data Generation Framework for Safety, Security, and Privacy Evaluation</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2608.14329">A Four-Axis Trustworthiness Benchmark for LLM-as-Judge in Principle-Based Regulation</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2606.29719">A Diagnostic Framework and Multi-Evaluator Audit of Evaluator-Driven Preference Dynamics in Self-Adapting LLM Agents</a> <span class="yr">2026</span></li></ul>
+      </div></div>
+    </article><article class="gap">
+      <div class="gaphead"><span class="sim">0.47</span>
+        <span class="muted">similarity · 29 cross-links (1.4% of members)</span></div>
+      <div class="gapcols">
+      <div class="cluster">
+        <div class="meta">A · cs.CL · 656 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2605.24919">MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2602.11166">Small Updates, Big Doubts: Does Parameter-Efficient Fine-tuning Enhance Hallucination Detection ?</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2605.24137">Empirical Analysis and Detection of Hallucinations in LLM-Generated Bug Report Summaries</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2601.03052">Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph</a> <span class="yr">2026</span></li></ul>
+      </div>
+      <div class="cluster">
+        <div class="meta">B · cs.CL · 1,429 papers</div>
+        <ul class="plain"><li><a href="https://arxiv.org/abs/2608.11657">Semantic Lenia: Emergence of Homeostatic Solitons within the Semantic Space of Large Language Models</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2505.09085">Human-like Cognitive Generalization for Large Models via Brain-in-the-loop Supervision</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2503.01832">Rotary Offset Features in Large Language Models</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2503.05613">A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models</a> <span class="yr">2025</span></li></ul>
       </div></div>
     </article>
   </section>
@@ -338,44 +386,44 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
     <div class="shead"><span class="num">03</span><h2>Underexplored islands</h2>
       <p>tight clusters whose nearest neighbouring cluster is still far away</p></div>
     <article class="island">
-      <div class="meta">cs.SE · 560 papers · nearest other cluster 0.31</div>
-      <ul class="plain"><li><a href="https://arxiv.org/abs/2604.16756">Mitigating Prompt-Induced Cognitive Biases in General-Purpose AI for Software Engineering</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2408.04918">Engaging Developers in Exploratory Unit Testing through Gamification</a> <span class="yr">2024</span></li><li><a href="https://arxiv.org/abs/2601.12811">Docker Does Not Guarantee Reproducibility</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2404.09983">Hybrid Work meets Agile Software Development: A Systematic Mapping Study</a> <span class="yr">2024</span></li></ul>
+      <div class="meta">cs.CV · 1,319 papers · nearest other cluster 0.32</div>
+      <ul class="plain"><li><a href="https://arxiv.org/abs/2211.14313">AICOM-MP: an AI-based Monkeypox Detector for Resource-Constrained Environments</a> <span class="yr">2022</span></li><li><a href="https://arxiv.org/abs/2110.08187">Crop Rotation Modeling for Deep Learning-Based Parcel Classification from Satellite Time Series</a> <span class="yr">2021</span></li><li><a href="https://arxiv.org/abs/1806.04017">Sheep identity recognition, age and weight estimation datasets</a> <span class="yr">2018</span></li><li><a href="https://arxiv.org/abs/2608.30161">AI-enabled Low-Cost 3D Maize Ear Morphometry Platform at Breeding Scale</a> <span class="yr">2026</span></li></ul>
     </article><article class="island">
-      <div class="meta">cs.DC · 781 papers · nearest other cluster 0.34</div>
-      <ul class="plain"><li><a href="https://arxiv.org/abs/2302.09551">Auto.gov: Learning-based Governance for Decentralized Finance (DeFi)</a> <span class="yr">2023</span></li><li><a href="https://arxiv.org/abs/2610.28939">Koala: Non-disruptive Reconfiguration for Long-running Stateful Dataflows</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2511.15421">When Can You Trust Bitcoin? Value-Dependent Block Confirmation to Determine Transaction Finalit</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2311.17668">RACED: Routing in Payment Channel Networks Using Distributed Hash Tables</a> <span class="yr">2023</span></li></ul>
+      <div class="meta">cs.IT · 4,712 papers · nearest other cluster 0.33</div>
+      <ul class="plain"><li><a href="https://arxiv.org/abs/2607.01342">Design rules for fault-tolerant multi-gate teleportation</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2610.35105">New families of additive non-RS MDS codes and ACD codes from twisted Reed-Solomon codes</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2503.08340">Online Conformal Compression for Zero-Delay Communication with Distortion Guarantees</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2608.20152">The Generalized Random Access Problem for Linear Codes</a> <span class="yr">2026</span></li></ul>
     </article><article class="island">
-      <div class="meta">cs.IT · 1,005 papers · nearest other cluster 0.34</div>
-      <ul class="plain"><li><a href="https://arxiv.org/abs/2107.08607">A unified polar decoder platform for low-power and low-cost devices</a> <span class="yr">2021</span></li><li><a href="https://arxiv.org/abs/2610.21879">One generation of the Standard Model as a quantum error-correcting code</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2610.35105">New families of additive non-RS MDS codes and ACD codes from twisted Reed-Solomon codes</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2608.20152">The Generalized Random Access Problem for Linear Codes</a> <span class="yr">2026</span></li></ul>
+      <div class="meta">cs.CV · 3,436 papers · nearest other cluster 0.33</div>
+      <ul class="plain"><li><a href="https://arxiv.org/abs/2205.09114">Dark solitons in Bose-Einstein condensates: a dataset for many-body physics research</a> <span class="yr">2022</span></li><li><a href="https://arxiv.org/abs/2409.08444">Towards Unified Facial Action Unit Recognition Framework by Large Language Models</a> <span class="yr">2024</span></li><li><a href="https://arxiv.org/abs/2401.12220">Automatic Recognition of Learning Resource Category in a Digital Library</a> <span class="yr">2023</span></li><li><a href="https://arxiv.org/abs/2304.08368">Human Gesture and Gait Analysis for Autism Detection</a> <span class="yr">2023</span></li></ul>
     </article><article class="island">
-      <div class="meta">math.OC · 964 papers · nearest other cluster 0.36</div>
-      <ul class="plain"><li><a href="https://arxiv.org/abs/1502.01321">Numerical Solution of Fuzzy Stochastic Differential Equation</a> <span class="yr">2015</span></li><li><a href="https://arxiv.org/abs/2109.08260">Stochastic Optimal Control of a Sailboat</a> <span class="yr">2021</span></li><li><a href="https://arxiv.org/abs/2610.33132">A Stationary Mean-Field Model for Carbon Market Stability Reserve</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2603.07262">Existence of the longest arcs for left-invariant three-dimensional contact sub-Lorentzian structures</a> <span class="yr">2026</span></li></ul>
+      <div class="meta">cs.DC · 1,733 papers · nearest other cluster 0.36</div>
+      <ul class="plain"><li><a href="https://arxiv.org/abs/2610.28939">Koala: Non-disruptive Reconfiguration for Long-running Stateful Dataflows</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2202.06021">Jarvis: Large-scale Server Monitoring with Adaptive Near-data Processing</a> <span class="yr">2022</span></li><li><a href="https://arxiv.org/abs/0903.0730">Grid Technologies</a> <span class="yr">2009</span></li><li><a href="https://arxiv.org/abs/0910.0097">Scalable Database Access Technologies for ATLAS Distributed Computing</a> <span class="yr">2009</span></li></ul>
     </article><article class="island">
-      <div class="meta">cs.CV · 709 papers · nearest other cluster 0.36</div>
-      <ul class="plain"><li><a href="https://arxiv.org/abs/2511.19575">HunyuanOCR Technical Report</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2503.06484">Sign Language Translation using Frame and Event Stream: Benchmark Dataset and Algorithms</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2007.03500">The Go Transformer: Natural Language Modeling for Game Play</a> <span class="yr">2020</span></li><li><a href="https://arxiv.org/abs/1708.07265">An Image Analysis Approach to the Calligraphy of Books</a> <span class="yr">2017</span></li></ul>
+      <div class="meta">cs.CV · 3,061 papers · nearest other cluster 0.36</div>
+      <ul class="plain"><li><a href="https://arxiv.org/abs/2510.08631">Out-of-Distribution Detection in LiDAR Semantic Segmentation Using Epistemic Uncertainty from Hierarchical GMMs</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2506.16436">An efficient neuromorphic approach for collision avoidance combining Stack-CNN with event cameras</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2501.05281">Comparison Study: Glacier Calving Front Delineation in Synthetic Aperture Radar Images With Deep Learning</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2312.14943">Flood Event Extraction from News Media to Support Satellite-Based Flood Insurance</a> <span class="yr">2023</span></li></ul>
     </article><article class="island">
-      <div class="meta">cs.CR · 990 papers · nearest other cluster 0.36</div>
-      <ul class="plain"><li><a href="https://arxiv.org/abs/2601.07122">Enhancing Cloud Network Resilience via a Robust LLM-Empowered Multi-Agent Reinforcement Learning Framework</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2610.24468">SENTRY: A Streaming Edge Network Trust Engine for Real-Time Audio Deepfake Detection</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2605.24542">AI-Driven Adaptive Adversaries and the Erosion of Cryptographic Trust in Public Key Systems</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2511.17902">DUPLE: An Intelligent Cross-Deployment Recognition Framework for Fiber-Optic Perimeter Security under Scarce Target Labels</a> <span class="yr">2025</span></li></ul>
+      <div class="meta">math.OC · 4,087 papers · nearest other cluster 0.36</div>
+      <ul class="plain"><li><a href="https://arxiv.org/abs/2603.11271">First and second-order optimality conditions for a bilinear controlled wave equation on an infinite horizon</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2603.12285">Transient Acceleration and Cross-Dissipation Interference in Fisher-Regularized Wasserstein Gradient Flows</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2512.18381">Studies on the Rao-Nakra Sandwich Beam: Well-Posedness, Dynamics, and Controllability</a> <span class="yr">2025</span></li><li><a href="https://arxiv.org/abs/2509.23086">On Optimal Markovian Couplings of Levy Processes</a> <span class="yr">2025</span></li></ul>
     </article><article class="island">
-      <div class="meta">cs.LG · 1,277 papers · nearest other cluster 0.36</div>
-      <ul class="plain"><li><a href="https://arxiv.org/abs/2609.24559">$t_0$: A Time-Series Foundation Model for Forecasting with Context</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2606.07569">TriHead-GAN: A Generative Adversarial Network with Triple-Head Discriminator for Carbon Emission Time Series Generation</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2604.16835">The CTLNet for Shanghai Composite Index Prediction</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2603.03963">TFWaveFormer: Temporal-Frequency Collaborative Multi-level Wavelet Transformer for Dynamic Link Prediction</a> <span class="yr">2026</span></li></ul>
+      <div class="meta">math.NA · 9,221 papers · nearest other cluster 0.36</div>
+      <ul class="plain"><li><a href="https://arxiv.org/abs/2610.35664">Singularity Analysis of Laplace Boundary Integral Equations on Three-Dimensional Domains with Corners</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2606.02930">Fast Tensor Network Imaginary Time Evolution by Implicit Stepping on Logarithmic Grids</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2603.09449">Exponential Convergence of $hp$-FEM for the Integral Fractional Laplacian on cuboids</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2512.10718">A Stabilized Finite Element Method for a Morpho-Visco-Poroelastic Model</a> <span class="yr">2025</span></li></ul>
     </article><article class="island">
-      <div class="meta">cs.CV · 452 papers · nearest other cluster 0.36</div>
-      <ul class="plain"><li><a href="https://arxiv.org/abs/2611.02725">AffToM: Benchmarking Recursive Affective Theory of Mind in Dynamic Multi-Party Interactions</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2604.16717">Detecting Alarming Student Verbal Responses using Text and Audio Classifier</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2601.08049">Integrating Attendance Tracking and Emotion Detection for Enhanced Student Engagement in Smart Classrooms</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2508.12742">On the Importance of Behavioral Nuances: Amplifying Non-Obvious Motor Noise Under True Empirical Considerations May Lead to Briefer Assays and Faster Classification Processes</a> <span class="yr">2025</span></li></ul>
+      <div class="meta">quant-ph · 3,237 papers · nearest other cluster 0.36</div>
+      <ul class="plain"><li><a href="https://arxiv.org/abs/2606.17102">Quantum Cinema: An Interactive Cinematic Exploration of Quantum Computing Hardware via Generative World Models</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2302.03012">Quantum Circuit Components for Cognitive Decision-Making</a> <span class="yr">2023</span></li><li><a href="https://arxiv.org/abs/2610.26833">Supervised Learning with Quantum Hamiltonian Embeddings</a> <span class="yr">2026</span></li><li><a href="https://arxiv.org/abs/2608.11648">A Quantum/Classical Example Oracle Separation for Making Things Up</a> <span class="yr">2026</span></li></ul>
     </article>
   </section>
 
   <section id="migration">
     <div class="shead"><span class="num">04</span><h2>Concepts change fields</h2>
       <p>for each concept, the dominant primary categories among its 300 nearest neighbours, by period</p></div>
-    <table><thead><tr><th>concept</th><th>2016-2018</th><th>2019-2021</th><th>2022-2024</th><th>2025-2027</th></tr></thead>
-    <tbody><tr><th scope='row'>speculative decoding<br><span class='muted'>draft-and-verify faster generation</span></th><td class='muted'>—</td><td class='muted'>—</td><td>67<br><span class='muted'>cs.CL (45), cs.LG (19)</span></td><td>233<br><span class='muted'>cs.CL (119), cs.LG (73)</span></td></tr><tr><th scope='row'>mixture of experts routing<br><span class='muted'>sparse expert routing</span></th><td class='muted'>—</td><td class='muted'>—</td><td>31<br><span class='muted'>cs.LG (15), cs.CL (13)</span></td><td>265<br><span class='muted'>cs.LG (145), cs.CL (56)</span></td></tr><tr><th scope='row'>knowledge distillation of reasoning<br><span class='muted'>compressing reasoning traces</span></th><td class='muted'>—</td><td>37<br><span class='muted'>cs.LG (18), cs.CL (14)</span></td><td>60<br><span class='muted'>cs.LG (25), cs.CL (21)</span></td><td>200<br><span class='muted'>cs.LG (105), cs.CL (55)</span></td></tr><tr><th scope='row'>quantisation for inference<br><span class='muted'>low-precision weights and activations</span></th><td class='muted'>—</td><td>23<br><span class='muted'>cs.LG (11), cs.CL (11)</span></td><td>80<br><span class='muted'>cs.LG (46), cs.CL (30)</span></td><td>195<br><span class='muted'>cs.LG (106), cs.CL (28)</span></td></tr><tr><th scope='row'>state space models<br><span class='muted'>linear-time sequence models</span></th><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td>292<br><span class='muted'>cs.LG (170), cs.AI (72)</span></td></tr><tr><th scope='row'>agent memory and tool use<br><span class='muted'>long-term memory for agents</span></th><td class='muted'>—</td><td class='muted'>—</td><td>19<br><span class='muted'>cs.LG (9), cs.AI (5)</span></td><td>280<br><span class='muted'>cs.LG (120), cs.AI (104)</span></td></tr></tbody></table>
+    <table><thead><tr><th>concept</th><th>2010-2012</th><th>2013-2015</th><th>2016-2018</th><th>2019-2021</th><th>2022-2024</th><th>2025-2027</th></tr></thead>
+    <tbody><tr><th scope='row'>speculative decoding<br><span class='muted'>draft-and-verify faster generation</span></th><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td>65<br><span class='muted'>cs.CL (49), cs.LG (10)</span></td><td>235<br><span class='muted'>cs.CL (126), cs.LG (73)</span></td></tr><tr><th scope='row'>mixture of experts routing<br><span class='muted'>sparse expert routing</span></th><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td>55<br><span class='muted'>cs.CL (28), cs.LG (23)</span></td><td>242<br><span class='muted'>cs.LG (138), cs.CL (52)</span></td></tr><tr><th scope='row'>knowledge distillation of reasoning<br><span class='muted'>compressing reasoning traces</span></th><td class='muted'>—</td><td class='muted'>—</td><td>10<br><span class='muted'>cs.CV (7), cs.CL (1)</span></td><td>39<br><span class='muted'>cs.CV (13), cs.LG (9)</span></td><td>108<br><span class='muted'>cs.CV (48), cs.LG (39)</span></td><td>140<br><span class='muted'>cs.CV (58), cs.LG (57)</span></td></tr><tr><th scope='row'>quantisation for inference<br><span class='muted'>low-precision weights and activations</span></th><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td>63<br><span class='muted'>cs.CL (32), cs.LG (25)</span></td><td>234<br><span class='muted'>cs.LG (74), cs.CL (71)</span></td></tr><tr><th scope='row'>state space models<br><span class='muted'>linear-time sequence models</span></th><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td>290<br><span class='muted'>cs.LG (153), cs.AI (66)</span></td></tr><tr><th scope='row'>agent memory and tool use<br><span class='muted'>long-term memory for agents</span></th><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td class='muted'>—</td><td>33<br><span class='muted'>cs.AI (13), cs.CL (10)</span></td><td>266<br><span class='muted'>cs.AI (114), cs.LG (89)</span></td></tr></tbody></table>
   </section>
 
   <section id="decay">
     <div class="shead"><span class="num">05</span><h2>Idea half-life</h2>
       <p>mean cosine between nearest neighbours versus publication-year gap</p></div>
-    <svg viewBox="0 0 660 210" role="img" aria-label="mean cosine versus publication-year gap"><line x1="46" y1="164.0" x2="614" y2="164.0" stroke="currentColor" opacity="0.2"/><polyline points="46.0,59.6 75.9,65.9 105.8,75.2 135.7,83.1 165.6,89.4 195.5,93.8 225.4,99.4 255.3,103.9 285.2,108.6 315.1,112.3 344.9,114.1 374.8,118.0 404.7,122.2 434.6,123.7 464.5,125.8 494.4,130.4 524.3,136.8 554.2,140.8 584.1,135.4 614.0,150.4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="46.0" cy="59.6" r="2.6" fill="currentColor"/><circle cx="75.9" cy="65.9" r="2.6" fill="currentColor"/><circle cx="105.8" cy="75.2" r="2.6" fill="currentColor"/><circle cx="135.7" cy="83.1" r="2.6" fill="currentColor"/><circle cx="165.6" cy="89.4" r="2.6" fill="currentColor"/><circle cx="195.5" cy="93.8" r="2.6" fill="currentColor"/><circle cx="225.4" cy="99.4" r="2.6" fill="currentColor"/><circle cx="255.3" cy="103.9" r="2.6" fill="currentColor"/><circle cx="285.2" cy="108.6" r="2.6" fill="currentColor"/><circle cx="315.1" cy="112.3" r="2.6" fill="currentColor"/><circle cx="344.9" cy="114.1" r="2.6" fill="currentColor"/><circle cx="374.8" cy="118.0" r="2.6" fill="currentColor"/><circle cx="404.7" cy="122.2" r="2.6" fill="currentColor"/><circle cx="434.6" cy="123.7" r="2.6" fill="currentColor"/><circle cx="464.5" cy="125.8" r="2.6" fill="currentColor"/><circle cx="494.4" cy="130.4" r="2.6" fill="currentColor"/><circle cx="524.3" cy="136.8" r="2.6" fill="currentColor"/><circle cx="554.2" cy="140.8" r="2.6" fill="currentColor"/><circle cx="584.1" cy="135.4" r="2.6" fill="currentColor"/><circle cx="614.0" cy="150.4" r="2.6" fill="currentColor"/><text x="38" y="153.4" class="ax" text-anchor="end">0.59</text><text x="38" y="108.0" class="ax" text-anchor="end">0.65</text><text x="38" y="62.6" class="ax" text-anchor="end">0.70</text><text x="46.0" y="180" class="ax">0</text><text x="195.5" y="180" class="ax">5</text><text x="344.9" y="180" class="ax">10</text><text x="494.4" y="180" class="ax">15</text></svg>
-    <p class="muted" style="font-size:0.85rem;margin-top:10px">Mean cosine falls from <b>0.703</b> for papers published in the same year to <b>0.588</b> at a 19-year gap — a real drift, not a dramatic one. The y-axis is
+    <svg viewBox="0 0 660 210" role="img" aria-label="mean cosine versus publication-year gap"><line x1="46" y1="164.0" x2="614" y2="164.0" stroke="currentColor" opacity="0.2"/><polyline points="46.0,59.6 75.9,64.3 105.8,72.2 135.7,80.5 165.6,87.6 195.5,93.4 225.4,98.5 255.3,103.2 285.2,107.6 315.1,112.1 344.9,119.0 374.8,123.0 404.7,127.7 434.6,131.9 464.5,132.9 494.4,139.6 524.3,146.7 554.2,147.8 584.1,147.1 614.0,150.4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="46.0" cy="59.6" r="2.6" fill="currentColor"/><circle cx="75.9" cy="64.3" r="2.6" fill="currentColor"/><circle cx="105.8" cy="72.2" r="2.6" fill="currentColor"/><circle cx="135.7" cy="80.5" r="2.6" fill="currentColor"/><circle cx="165.6" cy="87.6" r="2.6" fill="currentColor"/><circle cx="195.5" cy="93.4" r="2.6" fill="currentColor"/><circle cx="225.4" cy="98.5" r="2.6" fill="currentColor"/><circle cx="255.3" cy="103.2" r="2.6" fill="currentColor"/><circle cx="285.2" cy="107.6" r="2.6" fill="currentColor"/><circle cx="315.1" cy="112.1" r="2.6" fill="currentColor"/><circle cx="344.9" cy="119.0" r="2.6" fill="currentColor"/><circle cx="374.8" cy="123.0" r="2.6" fill="currentColor"/><circle cx="404.7" cy="127.7" r="2.6" fill="currentColor"/><circle cx="434.6" cy="131.9" r="2.6" fill="currentColor"/><circle cx="464.5" cy="132.9" r="2.6" fill="currentColor"/><circle cx="494.4" cy="139.6" r="2.6" fill="currentColor"/><circle cx="524.3" cy="146.7" r="2.6" fill="currentColor"/><circle cx="554.2" cy="147.8" r="2.6" fill="currentColor"/><circle cx="584.1" cy="147.1" r="2.6" fill="currentColor"/><circle cx="614.0" cy="150.4" r="2.6" fill="currentColor"/><text x="38" y="153.4" class="ax" text-anchor="end">0.63</text><text x="38" y="108.0" class="ax" text-anchor="end">0.67</text><text x="38" y="62.6" class="ax" text-anchor="end">0.71</text><text x="46.0" y="180" class="ax">0</text><text x="195.5" y="180" class="ax">5</text><text x="344.9" y="180" class="ax">10</text><text x="494.4" y="180" class="ax">15</text></svg>
+    <p class="muted" style="font-size:0.85rem;margin-top:10px">Mean cosine falls from <b>0.707</b> for papers published in the same year to <b>0.627</b> at a 19-year gap — a real drift, not a dramatic one. The y-axis is
     scaled to the observed range, so read the values, not the slope. No temporal feature is in
     the model; this is a property of the texts.</p>
   </section>
@@ -384,67 +432,113 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
     <div class="shead"><span class="num">06</span><h2>Cross-field anomalies</h2>
       <p>papers whose ten nearest neighbours all sit in other fields</p></div>
     <article class="anom">
-      <div class="meta">cs.LG · 2023 · neighbours cs.CL ×6, cs.CR ×3, cs.AI ×1</div>
-      <h3><a href="https://arxiv.org/abs/2310.08419">Jailbreaking Black Box Large Language Models in Twenty Queries</a></h3>
-      <p>There is growing interest in ensuring that large language models (LLMs) align with human values. However, the alignment of such models is vulnerable to adversarial jailbreaks, which coax LLMs into ove…</p>
+      <div class="meta">cs.AI · 2026 · neighbours cs.RO ×7, cs.CV ×3</div>
+      <h3><a href="https://arxiv.org/abs/2611.13030">APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models</a></h3>
+      <p>Vision-language-action (VLA) policies have demonstrated strong generalization in robotic manipulation, yet processing dense visual tokens often incurs high inference latency. Visual token pruning offe…</p>
     </article><article class="anom">
-      <div class="meta">cs.AR · 2026 · neighbours cs.LG ×5, cs.AI ×2, cs.DC ×2</div>
-      <h3><a href="https://arxiv.org/abs/2608.11688">APEX: Adaptive Expert Prefetching for Memory-Efficient Edge MoE Inference</a></h3>
-      <p>Mixture-of-Experts (MoE) models are attractive for edge deployment because they provide high model capacity while activating only a small subset of parameters per token, improving compute efficiency. …</p>
+      <div class="meta">cs.AI · 2024 · neighbours cs.CL ×4, cs.LG ×3, cs.CR ×3</div>
+      <h3><a href="https://arxiv.org/abs/2408.09600">Antidote: Post-fine-tuning Safety Alignment for Large Language Models against Harmful Fine-tuning</a></h3>
+      <p>Safety aligned Large Language Models (LLMs) are vulnerable to harmful fine-tuning attacks -- a few harmful data mixed in the fine-tuning dataset can break the LLMs&#x27;s safety alignment. While several de…</p>
     </article><article class="anom">
-      <div class="meta">cs.AI · 2026 · neighbours cs.LG ×6, cs.CL ×4</div>
-      <h3><a href="https://arxiv.org/abs/2610.02678">Spend Teacher Tokens Where They Matter: Success-Referenced On-Policy Distillation</a></h3>
-      <p>On-policy distillation (OPD) combines student-generated rollouts with dense token-level supervision from a teacher, but providing such supervision for every rollout requires substantial teacher comput…</p>
+      <div class="meta">cs.LG · 2025 · neighbours cs.RO ×6, cs.CV ×3, cs.AI ×1</div>
+      <h3><a href="https://arxiv.org/abs/2511.15669">DeepThinkVLA: Enhancing Reasoning Capability of Vision-Language-Action Models</a></h3>
+      <p>Does Chain-of-Thought (CoT) reasoning genuinely improve Vision Language Action (VLA) models, or does it merely add overhead? Existing CoT-VLA systems report limited and inconsistent gains, yet no prio…</p>
     </article><article class="anom">
-      <div class="meta">cs.CV · 2026 · neighbours cs.LG ×9, cs.AI ×1</div>
-      <h3><a href="https://arxiv.org/abs/2610.17730">DT-LoRA: Reaching Beyond the Tangent Space of Low-Rank Adaptation</a></h3>
-      <p>Low-rank adaptation (LoRA) often underperforms full fine-tuning. We investigate this performance gap through a tangent-space lens: factorized updates are confined to the tangent space of the current l…</p>
+      <div class="meta">cs.CL · 2024 · neighbours cs.LG ×5, cs.CR ×4, cs.AI ×1</div>
+      <h3><a href="https://arxiv.org/abs/2409.01586">Booster: Tackling Harmful Fine-tuning for Large Language Models via Attenuating Harmful Perturbation</a></h3>
+      <p>Harmful fine-tuning attack poses serious safety concerns for large language models&#x27; fine-tuning-as-a-service. While existing defenses have been proposed to mitigate the issue, their performances are s…</p>
     </article><article class="anom">
-      <div class="meta">stat.ML · 2025 · neighbours cs.LG ×7, cs.CL ×2, cs.AI ×1</div>
-      <h3><a href="https://arxiv.org/abs/2504.03784">Robust Reinforcement Learning from Human Feedback for Large Language Models Fine-Tuning</a></h3>
-      <p>Reinforcement learning from human feedback (RLHF) has emerged as a key technique for aligning the output of large language models (LLMs) with human preferences. To learn the reward function, most exis…</p>
+      <div class="meta">cs.DC · 2025 · neighbours cs.LG ×9, cs.CL ×1</div>
+      <h3><a href="https://arxiv.org/abs/2506.02001">EcoLoRA: Communication-Efficient Federated Fine-Tuning of Large Language Models</a></h3>
+      <p>To address data locality and privacy restrictions, Federated Learning (FL) has recently been adopted to fine-tune large language models (LLMs), enabling improved performance on various downstream task…</p>
     </article><article class="anom">
-      <div class="meta">cs.AI · 2024 · neighbours cs.LG ×6, cs.CL ×4</div>
-      <h3><a href="https://arxiv.org/abs/2405.17956">Unified Preference Optimization: Language Model Alignment Beyond the Preference Frontier</a></h3>
-      <p>For aligning large language models (LLMs), prior work has leveraged reinforcement learning via human feedback (RLHF) or variations of direct preference optimization (DPO). While DPO offers a simpler f…</p>
+      <div class="meta">cs.CL · 2024 · neighbours cs.CR ×9, cs.LG ×1</div>
+      <h3><a href="https://arxiv.org/abs/2403.02691">InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents</a></h3>
+      <p>Recent work has embodied LLMs as agents, allowing them to access tools, perform actions, and interact with external content (e.g., emails or websites). However, external content introduces the risk of…</p>
     </article>
   </section>
 
+  <section id="lag">
+    <div class="shead"><span class="num">07</span><h2>How long until the same idea shows up elsewhere</h2>
+      <p>publication-year gap inside each cross-field twin pair</p></div>
+    <p class='muted'>Across 241 cross-field twins: median gap <b>1 years</b>, mean 1.0; 103 pairs appeared in the same year. Distribution: 0 yr → 103, 1 yr → 89, 2 yr → 29, 3 yr → 8, 4 yr → 5, 5 yr → 5, 9 yr → 1, 10 yr → 1.</p>
+  </section>
+
+  <section id="gravity">
+    <div class="shead"><span class="num">08</span><h2>Who borrows from whom</h2>
+      <p>for each field, where its papers' nearest neighbours live</p></div>
+    <table><thead><tr><th>papers in</th><th>borrow most from</th></tr></thead><tbody><tr><th scope='row'>cs.CV</th><td>cs.LG <span class='muted'>(45453)</span>, eess.IV <span class='muted'>(32896)</span>, cs.RO <span class='muted'>(15485)</span></td></tr><tr><th scope='row'>cs.LG</th><td>cs.CV <span class='muted'>(51632)</span>, stat.ML <span class='muted'>(43837)</span>, cs.AI <span class='muted'>(37480)</span></td></tr><tr><th scope='row'>cs.CL</th><td>cs.LG <span class='muted'>(33286)</span>, cs.AI <span class='muted'>(31853)</span>, cs.CV <span class='muted'>(13109)</span></td></tr><tr><th scope='row'>cs.AI</th><td>cs.LG <span class='muted'>(42431)</span>, cs.CL <span class='muted'>(39300)</span>, cs.CV <span class='muted'>(13569)</span></td></tr><tr><th scope='row'>cs.RO</th><td>cs.CV <span class='muted'>(20370)</span>, cs.LG <span class='muted'>(8274)</span>, cs.AI <span class='muted'>(6080)</span></td></tr><tr><th scope='row'>math.OC</th><td>cs.LG <span class='muted'>(12455)</span>, eess.SY <span class='muted'>(7946)</span>, math.NA <span class='muted'>(6097)</span></td></tr><tr><th scope='row'>math.NA</th><td>math.OC <span class='muted'>(6374)</span>, cs.LG <span class='muted'>(5782)</span>, math.AP <span class='muted'>(2195)</span></td></tr><tr><th scope='row'>eess.SP</th><td>cs.IT <span class='muted'>(26207)</span>, cs.LG <span class='muted'>(11451)</span>, cs.CV <span class='muted'>(5002)</span></td></tr><tr><th scope='row'>cs.IT</th><td>eess.SP <span class='muted'>(20783)</span>, cs.LG <span class='muted'>(3759)</span>, cs.NI <span class='muted'>(2681)</span></td></tr><tr><th scope='row'>stat.ML</th><td>cs.LG <span class='muted'>(42901)</span>, stat.ME <span class='muted'>(3676)</span>, cs.CV <span class='muted'>(3486)</span></td></tr><tr><th scope='row'>cs.SE</th><td>cs.AI <span class='muted'>(5872)</span>, cs.CL <span class='muted'>(4786)</span>, cs.CR <span class='muted'>(4301)</span></td></tr><tr><th scope='row'>cs.DC</th><td>cs.LG <span class='muted'>(7469)</span>, cs.DS <span class='muted'>(3699)</span>, cs.AR <span class='muted'>(2732)</span></td></tr></tbody></table>
+  </section>
+
+  <section id="dupes">
+    <div class="shead"><span class="num">09</span><h2>Near-duplicates</h2>
+      <p>cosine ≥ 0.975 — independent work or the same paper twice</p></div>
+    <article class='anom'><div class='meta'>1.0001 · 2023 / 2023</div><h3><a href='https://arxiv.org/abs/2306.10354'>LLMVA-GEBC: Large Language Model with Video Adapter for Generic Event Boundary Captioning</a></h3><h3><a href='https://arxiv.org/abs/2306.10354'>LLMVA-GEBC: Large Language Model with Video Adapter for Generic Event Boundary Captioning</a></h3></article><article class='anom'><div class='meta'>1.0000 · 2020 / 2020</div><h3><a href='https://arxiv.org/abs/2007.01289'>Image Shape Manipulation from a Single Augmented Training Sample</a></h3><h3><a href='https://arxiv.org/abs/2007.01289'>Image Shape Manipulation from a Single Augmented Training Sample</a></h3></article><article class='anom'><div class='meta'>1.0000 · 2021 / 2020</div><h3><a href='https://arxiv.org/abs/2109.06151'>Image Shape Manipulation from a Single Augmented Training Sample</a></h3><h3><a href='https://arxiv.org/abs/2007.01289'>Image Shape Manipulation from a Single Augmented Training Sample</a></h3></article><article class='anom'><div class='meta'>1.0000 · 2023 / 2023</div><h3><a href='https://arxiv.org/abs/2311.07636'>Attention-based Multi-task Learning for Base Editor Outcome Prediction</a></h3><h3><a href='https://arxiv.org/abs/2311.07636'>Attention-based Multi-task Learning for Base Editor Outcome Prediction</a></h3></article><article class='anom'><div class='meta'>1.0000 · 2023 / 2023</div><h3><a href='https://arxiv.org/abs/2310.02919'>Attention-based Multi-task Learning for Base Editor Outcome Prediction</a></h3><h3><a href='https://arxiv.org/abs/2311.07636'>Attention-based Multi-task Learning for Base Editor Outcome Prediction</a></h3></article><article class='anom'><div class='meta'>1.0000 · 2024 / 2024</div><h3><a href='https://arxiv.org/abs/2407.03338'>Error Inhibiting Methods for Finite Elements</a></h3><h3><a href='https://arxiv.org/abs/2407.03338'>Error Inhibiting Methods for Finite Elements</a></h3></article>
+  </section>
+
+  <section id="emerging">
+    <div class="shead"><span class="num">10</span><h2>Emerging clusters</h2>
+      <p>clusters whose papers are disproportionately from 2024 onward</p></div>
+    <article class='island'><div class='meta'>cs.CL · 1,143 papers · recent share 98% vs early 0%</div><ul class='plain'><li><a href='https://arxiv.org/abs/2505.13506'>EcoSafeRAG: Efficient Security through Context Analysis in Retrieval-Augmented Generation</a> <span class='yr'>2025</span></li><li><a href='https://arxiv.org/abs/2411.01022'>Provenance: A Light-weight Fact-checker for Retrieval Augmented LLM Generation Output</a> <span class='yr'>2024</span></li><li><a href='https://arxiv.org/abs/2610.35412'>Read the Route: Attention-Steered Hypergraph Retrieval for Multi-hop RAG</a> <span class='yr'>2026</span></li></ul></article><article class='island'><div class='meta'>cs.AI · 1,697 papers · recent share 97% vs early 0%</div><ul class='plain'><li><a href='https://arxiv.org/abs/2503.11301'>GNNs as Predictors of Agentic Workflow Performances</a> <span class='yr'>2025</span></li><li><a href='https://arxiv.org/abs/2303.11366'>Reflexion: Language Agents with Verbal Reinforcement Learning</a> <span class='yr'>2023</span></li><li><a href='https://arxiv.org/abs/2610.26101'>Reliable Before Profitable: QuantHarness for Governing Financial Strategy Development with LLM Agents</a> <span class='yr'>2026</span></li></ul></article><article class='island'><div class='meta'>cs.LG · 1,603 papers · recent share 96% vs early 0%</div><ul class='plain'><li><a href='https://arxiv.org/abs/2607.13051'>Precomputing the Future-Offset Average in TriAttention</a> <span class='yr'>2026</span></li><li><a href='https://arxiv.org/abs/2506.00008'>AI Accelerators for Large Language Model Inference: Architecture Analysis and Scaling Strategies</a> <span class='yr'>2025</span></li><li><a href='https://arxiv.org/abs/2411.01142'>NEO: Saving GPU Memory Crisis with CPU Offloading for Online LLM Inference</a> <span class='yr'>2024</span></li></ul></article><article class='island'><div class='meta'>cs.SE · 787 papers · recent share 97% vs early 1%</div><ul class='plain'><li><a href='https://arxiv.org/abs/2606.13368'>IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing</a> <span class='yr'>2026</span></li><li><a href='https://arxiv.org/abs/2511.16004'>InfCode: Adversarial Iterative Refinement of Tests and Patches for Reliable Software Issue Resolution</a> <span class='yr'>2025</span></li><li><a href='https://arxiv.org/abs/2607.16680'>Specification-Driven Development as the Foundation of AI-Native Enterprise Software Engineering</a> <span class='yr'>2026</span></li></ul></article><article class='island'><div class='meta'>cs.AI · 1,400 papers · recent share 96% vs early 2%</div><ul class='plain'><li><a href='https://arxiv.org/abs/2610.28989'>AgentPolicyForge: From Executable Environments to Policy Benchmarks and Adaptive Guards</a> <span class='yr'>2026</span></li><li><a href='https://arxiv.org/abs/2610.26369'>Autonomous intelligence for mining productivity: a multi-agent AI approach to operational value creation</a> <span class='yr'>2026</span></li><li><a href='https://arxiv.org/abs/2604.15415'>HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?</a> <span class='yr'>2026</span></li></ul></article>
+  </section>
+
+  <section id="quality">
+    <div class="shead"><span class="num">11</span><h2>Does it actually retrieve?</h2>
+      <p>retrieval quality measured on the full index, not a pilot</p></div>
+    <h3>Litsearch (300 queries)</h3><table><thead><tr><th>mode</th><th>R@10</th><th>MRR</th><th>nDCG@10</th></tr></thead><tbody><tr><th scope='row'>dense</th><td>0.498</td><td>0.341</td><td>0.381</td></tr><tr><th scope='row'>lexical</th><td>0.003</td><td>0.003</td><td>0.003</td></tr><tr><th scope='row'>hybrid</th><td>0.502</td><td>0.344</td><td>0.384</td></tr></tbody></table>
+    <h3>Curated (16 queries)</h3><table><thead><tr><th>mode</th><th>R@10</th><th>MRR</th><th>nDCG@10</th></tr></thead><tbody><tr><th scope='row'>dense</th><td>0.016</td><td>0.021</td><td>0.031</td></tr><tr><th scope='row'>lexical</th><td>0.016</td><td>0.010</td><td>0.022</td></tr><tr><th scope='row'>hybrid</th><td>0.047</td><td>0.046</td><td>0.080</td></tr></tbody></table>
+  </section>
+
+  <section id="machine">
+    <div class="shead"><span class="num">12</span><h2>The machine</h2>
+      <p>one BC-250 APU, shared memory, 892k embeddings</p></div>
+    
+    <table><tbody>
+      <tr><th scope="row">corpus embedded</th><td>892,504 papers</td></tr>
+      <tr><th scope="row">coverage of tier 1+2</th><td>100.0%</td></tr>
+      <tr><th scope="row">vector dimensions</th><td>399,994 sampled, 1024 d</td></tr>
+      <tr><th scope="row">ANN recall@100 vs exact</th><td>0.9605</td></tr>
+      <tr><th scope="row">title → same paper</th><td>R@1 0.93, R@10 0.98</td></tr>
+      <tr><th scope="row">abstract sentence → source</th><td>R@10 0.725, R@100 0.762</td></tr>
+      <tr><th scope="row">sustained throughput</th><td>12.1 papers/s at ~4.1 k tokens/s, 81–96 °C, 67–134 W</td></tr>
+    </tbody></table>
+  </section>
+
   <section id="queries">
-    <div class="shead"><span class="num">07</span><h2>Your questions, answered by geometry</h2>
+    <div class="shead"><span class="num">13</span><h2>Your questions, answered by geometry</h2>
       <p>dense retrieval, top hits, cosine in the margin</p></div>
     <article class="query">
       <div class="qtext">“Improving reasoning accuracy in sub-2B models without spending more inference tokens”</div>
       <div class="meta">efficient language models</div>
-      <ol class="plain"><li><a href="https://arxiv.org/abs/2605.08665">Hint Tuning: Less Data Makes Better Reasoners</a> <span class="yr">2026</span><span class="cosinline">0.774</span></li><li><a href="https://arxiv.org/abs/2606.25519">Quantization Inflates Reasoning: Token Inflation as a Hidden Cost of Low-Bit Reasoning Models</a> <span class="yr">2026</span><span class="cosinline">0.761</span></li><li><a href="https://arxiv.org/abs/2606.02011">Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery</a> <span class="yr">2026</span><span class="cosinline">0.756</span></li><li><a href="https://arxiv.org/abs/2605.16874">Reasoning Can Be Restored by Correcting a Few Decision Tokens</a> <span class="yr">2026</span><span class="cosinline">0.753</span></li></ol>
+      <ol class="plain"><li><a href="https://arxiv.org/abs/2605.08665">Hint Tuning: Less Data Makes Better Reasoners</a> <span class="yr">2026</span><span class="cosinline">0.775</span></li><li><a href="https://arxiv.org/abs/2606.25519">Quantization Inflates Reasoning: Token Inflation as a Hidden Cost of Low-Bit Reasoning Models</a> <span class="yr">2026</span><span class="cosinline">0.761</span></li><li><a href="https://arxiv.org/abs/2606.02011">Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery</a> <span class="yr">2026</span><span class="cosinline">0.756</span></li><li><a href="https://arxiv.org/abs/2605.16874">Reasoning Can Be Restored by Correcting a Few Decision Tokens</a> <span class="yr">2026</span><span class="cosinline">0.753</span></li></ol>
     </article><article class="query">
       <div class="qtext">“Knowledge distillation that preserves the teacher&#x27;s general capabilities”</div>
       <div class="meta">efficient language models</div>
-      <ol class="plain"><li><a href="https://arxiv.org/abs/2106.05945">Does Knowledge Distillation Really Work?</a> <span class="yr">2021</span><span class="cosinline">0.845</span></li><li><a href="https://arxiv.org/abs/1910.01348">On the Efficacy of Knowledge Distillation</a> <span class="yr">2019</span><span class="cosinline">0.843</span></li><li><a href="https://arxiv.org/abs/2205.16004">What Knowledge Gets Distilled in Knowledge Distillation?</a> <span class="yr">2022</span><span class="cosinline">0.829</span></li><li><a href="https://arxiv.org/abs/2103.00497">Distilling Knowledge via Intermediate Classifiers</a> <span class="yr">2021</span><span class="cosinline">0.826</span></li></ol>
+      <ol class="plain"><li><a href="https://arxiv.org/abs/2106.05945">Does Knowledge Distillation Really Work?</a> <span class="yr">2021</span><span class="cosinline">0.844</span></li><li><a href="https://arxiv.org/abs/1910.01348">On the Efficacy of Knowledge Distillation</a> <span class="yr">2019</span><span class="cosinline">0.843</span></li><li><a href="https://arxiv.org/abs/2205.16004">What Knowledge Gets Distilled in Knowledge Distillation?</a> <span class="yr">2022</span><span class="cosinline">0.830</span></li><li><a href="https://arxiv.org/abs/2103.00497">Distilling Knowledge via Intermediate Classifiers</a> <span class="yr">2021</span><span class="cosinline">0.826</span></li></ol>
     </article><article class="query">
       <div class="qtext">“Preventing catastrophic forgetting during continual pretraining”</div>
       <div class="meta">model training</div>
-      <ol class="plain"><li><a href="https://arxiv.org/abs/2205.09357">Continual Pre-Training Mitigates Forgetting in Language and Vision</a> <span class="yr">2022</span><span class="cosinline">0.856</span></li><li><a href="https://arxiv.org/abs/2112.09153">An Empirical Investigation of the Role of Pre-training in Lifelong Learning</a> <span class="yr">2021</span><span class="cosinline">0.802</span></li><li><a href="https://arxiv.org/abs/2610.09835">A Deafening Silence: Catastrophic Forgetting Lives in the Output Embeddings of Tokens the Data Never Speaks</a> <span class="yr">2026</span><span class="cosinline">0.780</span></li><li><a href="https://arxiv.org/abs/2401.03129">Examining Forgetting in Continual Pre-training of Aligned Large Language Models</a> <span class="yr">2024</span><span class="cosinline">0.779</span></li></ol>
+      <ol class="plain"><li><a href="https://arxiv.org/abs/2205.09357">Continual Pre-Training Mitigates Forgetting in Language and Vision</a> <span class="yr">2022</span><span class="cosinline">0.857</span></li><li><a href="https://arxiv.org/abs/2112.09153">An Empirical Investigation of the Role of Pre-training in Lifelong Learning</a> <span class="yr">2021</span><span class="cosinline">0.801</span></li><li><a href="https://arxiv.org/abs/2610.09835">A Deafening Silence: Catastrophic Forgetting Lives in the Output Embeddings of Tokens the Data Never Speaks</a> <span class="yr">2026</span><span class="cosinline">0.780</span></li><li><a href="https://arxiv.org/abs/2401.03129">Examining Forgetting in Continual Pre-training of Aligned Large Language Models</a> <span class="yr">2024</span><span class="cosinline">0.779</span></li></ol>
     </article><article class="query">
       <div class="qtext">“Low-rank adaptation that does not degrade existing capabilities”</div>
       <div class="meta">model training</div>
-      <ol class="plain"><li><a href="https://arxiv.org/abs/2608.31036">Normalized Low-Rank Adaptation</a> <span class="yr">2026</span><span class="cosinline">0.747</span></li><li><a href="https://arxiv.org/abs/2609.32002">What Does the Rank Buy? A Spectral and Distributional Analysis of Low-Rank Adaptation</a> <span class="yr">2026</span><span class="cosinline">0.745</span></li><li><a href="https://arxiv.org/abs/2610.23343">How Finite-Rank Bottlenecks Shape the Low-Rank Adaptation Landscape</a> <span class="yr">2026</span><span class="cosinline">0.744</span></li><li><a href="https://arxiv.org/abs/2610.19700">ReGRA: Residual-Gradient Adaptation for Complementary Low-Rank Fine-Tuning</a> <span class="yr">2026</span><span class="cosinline">0.742</span></li></ol>
+      <ol class="plain"><li><a href="https://arxiv.org/abs/2608.31036">Normalized Low-Rank Adaptation</a> <span class="yr">2026</span><span class="cosinline">0.747</span></li><li><a href="https://arxiv.org/abs/2507.00327">Beyond Low-Rank Tuning: Model Prior-Guided Rank Allocation for Effective Transfer in Low-Data and Large-Gap Regimes</a> <span class="yr">2025</span><span class="cosinline">0.747</span></li><li><a href="https://arxiv.org/abs/2609.32002">What Does the Rank Buy? A Spectral and Distributional Analysis of Low-Rank Adaptation</a> <span class="yr">2026</span><span class="cosinline">0.745</span></li><li><a href="https://arxiv.org/abs/2610.23343">How Finite-Rank Bottlenecks Shape the Low-Rank Adaptation Landscape</a> <span class="yr">2026</span><span class="cosinline">0.744</span></li></ol>
     </article><article class="query">
       <div class="qtext">“GPU kernel optimisation for AMD RDNA architectures”</div>
       <div class="meta">consumer gpu compute</div>
-      <ol class="plain"><li><a href="https://arxiv.org/abs/2609.12471">AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization</a> <span class="yr">2026</span><span class="cosinline">0.694</span></li><li><a href="https://arxiv.org/abs/2511.08083">HipKittens: Fast and Furious AMD Kernels</a> <span class="yr">2025</span><span class="cosinline">0.678</span></li><li><a href="https://arxiv.org/abs/2606.16497">daVinci-kernel: Co-Evolving Skill Selection, Summarization, and Utilization via RL for GPU Kernel Optimization</a> <span class="yr">2026</span><span class="cosinline">0.672</span></li><li><a href="https://arxiv.org/abs/2610.36576">Less is more: learning what to profile for GPU kernel optimization</a> <span class="yr">2026</span><span class="cosinline">0.672</span></li></ol>
+      <ol class="plain"><li><a href="https://arxiv.org/abs/2608.20711">AsmEvo: Agentic Assembly-Level Optimization of AMD GPU Kernels with Functional Equivalence Verification</a> <span class="yr">2026</span><span class="cosinline">0.748</span></li><li><a href="https://arxiv.org/abs/2608.02611">KernelBrain: Coarse-to-Fine, Budget-Aware Search for Agentic GPU Kernel Optimization</a> <span class="yr">2026</span><span class="cosinline">0.700</span></li><li><a href="https://arxiv.org/abs/2609.12471">AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization</a> <span class="yr">2026</span><span class="cosinline">0.695</span></li><li><a href="https://arxiv.org/abs/2506.20807">GPU Kernel Scientist: An LLM-Driven Framework for Iterative Kernel Optimization</a> <span class="yr">2025</span><span class="cosinline">0.682</span></li></ol>
     </article><article class="query">
       <div class="qtext">“Alternatives to full self-attention for resource-constrained models”</div>
       <div class="meta">consumer gpu compute</div>
-      <ol class="plain"><li><a href="https://arxiv.org/abs/2101.05216">AttentionLite: Towards Efficient Self-Attention Models for Vision</a> <span class="yr">2020</span><span class="cosinline">0.716</span></li><li><a href="https://arxiv.org/abs/2505.00315">Mixture of Sparse Attention: Content-Based Learnable Sparse Attention via Expert-Choice Routing</a> <span class="yr">2025</span><span class="cosinline">0.703</span></li><li><a href="https://arxiv.org/abs/2502.08246">Inference-time sparse attention with asymmetric indexing</a> <span class="yr">2025</span><span class="cosinline">0.684</span></li><li><a href="https://arxiv.org/abs/2111.09714">You Only Sample (Almost) Once: Linear Cost Self-Attention Via Bernoulli Sampling</a> <span class="yr">2021</span><span class="cosinline">0.680</span></li></ol>
+      <ol class="plain"><li><a href="https://arxiv.org/abs/2112.05682">Self-attention Does Not Need $O(n^2)$ Memory</a> <span class="yr">2021</span><span class="cosinline">0.737</span></li><li><a href="https://arxiv.org/abs/2403.01643">Cost-Effective Attention Mechanisms for Low Resource Settings: Necessity &amp; Sufficiency of Linear Transformations</a> <span class="yr">2024</span><span class="cosinline">0.721</span></li><li><a href="https://arxiv.org/abs/2101.05216">AttentionLite: Towards Efficient Self-Attention Models for Vision</a> <span class="yr">2020</span><span class="cosinline">0.716</span></li><li><a href="https://arxiv.org/abs/2511.20102">SSA: Sparse Sparse Attention by Aligning Full and Sparse Attention Outputs in Feature Space</a> <span class="yr">2025</span><span class="cosinline">0.710</span></li></ol>
     </article><article class="query">
       <div class="qtext">“Streaming speech recognition on mobile devices”</div>
       <div class="meta">edge intelligence</div>
-      <ol class="plain"><li><a href="https://arxiv.org/abs/2210.13761">Streaming Parrotron for on-device speech-to-speech conversion</a> <span class="yr">2022</span><span class="cosinline">0.796</span></li><li><a href="https://arxiv.org/abs/2110.04656">Streaming on-device detection of device directed speech from voice and touch-based invocation</a> <span class="yr">2021</span><span class="cosinline">0.722</span></li><li><a href="https://arxiv.org/abs/2611.14421">Earlybird: Predictive Streaming Speech Recognition in 29M Parameters</a> <span class="yr">2026</span><span class="cosinline">0.714</span></li><li><a href="https://arxiv.org/abs/2009.04323">VoiceFilter-Lite: Streaming Targeted Voice Separation for On-Device Speech Recognition</a> <span class="yr">2020</span><span class="cosinline">0.713</span></li></ol>
+      <ol class="plain"><li><a href="https://arxiv.org/abs/2210.13761">Streaming Parrotron for on-device speech-to-speech conversion</a> <span class="yr">2022</span><span class="cosinline">0.796</span></li><li><a href="https://arxiv.org/abs/1811.06621">Streaming End-to-end Speech Recognition For Mobile Devices</a> <span class="yr">2018</span><span class="cosinline">0.786</span></li><li><a href="https://arxiv.org/abs/1603.03185">Personalized Speech recognition on mobile devices</a> <span class="yr">2016</span><span class="cosinline">0.756</span></li><li><a href="https://arxiv.org/abs/2412.11272">WhisperFlow: speech foundation models in real time</a> <span class="yr">2024</span><span class="cosinline">0.731</span></li></ol>
     </article><article class="query">
       <div class="qtext">“Long-term memory and tool use in small autonomous agents”</div>
       <div class="meta">agentic intelligence</div>
-      <ol class="plain"><li><a href="https://arxiv.org/abs/2611.20230">A Matrix with Steps: An Episodic and Procedural Memory Method for Tool-Using Agents and Robots</a> <span class="yr">2026</span><span class="cosinline">0.707</span></li><li><a href="https://arxiv.org/abs/2610.26554">BetaMem: Learning to Remember a Changing World for Embodied Agents</a> <span class="yr">2026</span><span class="cosinline">0.704</span></li><li><a href="https://arxiv.org/abs/2602.06052">A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents</a> <span class="yr">2026</span><span class="cosinline">0.693</span></li><li><a href="https://arxiv.org/abs/2608.22533">CONTRAMEM: Learning Self-Evolving Procedural Memory from Contrasting Multi-Model Trajectories</a> <span class="yr">2026</span><span class="cosinline">0.675</span></li></ol>
+      <ol class="plain"><li><a href="https://arxiv.org/abs/2601.19935">Mem2ActBench: A Benchmark for Evaluating Long-Term Memory Utilization in Task-Oriented Autonomous Agents</a> <span class="yr">2026</span><span class="cosinline">0.726</span></li><li><a href="https://arxiv.org/abs/2611.20230">A Matrix with Steps: An Episodic and Procedural Memory Method for Tool-Using Agents and Robots</a> <span class="yr">2026</span><span class="cosinline">0.706</span></li><li><a href="https://arxiv.org/abs/2610.26554">BetaMem: Learning to Remember a Changing World for Embodied Agents</a> <span class="yr">2026</span><span class="cosinline">0.704</span></li><li><a href="https://arxiv.org/abs/2606.06787">AdMem: Advanced Memory for Task-solving Agents</a> <span class="yr">2026</span><span class="cosinline">0.700</span></li></ol>
     </article>
   </section>
 
@@ -453,10 +547,10 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
     <code>953179ab</code> (3,257,823 papers, metadata only). Model: Qwen3-Embedding-0.6B
     (Q8_0, last-token pooling, L2-normalised, 1,024 d) served by llama.cpp on Vulkan.
     Documents are <code>Title: … / Abstract: …</code>; queries carry the model's instruction
-    prefix. Twins are drawn from a 200,002-vector random sample with an IVF index over the
+    prefix. Twins are drawn from a 399,994-vector random sample with an IVF index over the
     same sample; categories come from arXiv metadata. Clustering: k-means on the sample.</p>
     <p><b>Caveats.</b> The embedding run is still in progress, so this sample is
-    23% of tier 1+2 rather than all of it. Similarity is not proof of
+    100% of tier 1+2 rather than all of it. Similarity is not proof of
     equivalence — these are leads to read, not claims. No citation graph was used.
     Abstracts are quoted for identification; each links to arXiv and keeps its own licence.</p>
     <p><a href="data/findings.json">findings.json</a> ·
