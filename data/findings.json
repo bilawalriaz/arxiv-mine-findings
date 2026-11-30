@@ -1,0 +1,2245 @@
+{
+ "config_id": "qwen3-emb-0.6b-q8-last-1024",
+ "sample": 200000,
+ "cross_field_twins": [
+  {
+   "cosine": 0.9686,
+   "a": {
+    "id": "2507.18560",
+    "title": "HARLF: Hierarchical Reinforcement Learning and Lightweight LLM-Driven Sentiment Integration for Financial Portfolio Optimization",
+    "cats": [
+     "cs.AI",
+     "q-fin.PM"
+    ],
+    "year": 2025,
+    "abstract": "This paper presents a novel hierarchical framework for portfolio optimization, integrating lightweight Large Language Models (LLMs) with Deep Reinforcement Learning (DRL) to combine sentiment signals from financial news with traditional mar\u2026"
+   },
+   "b": {
+    "id": "2507.22932",
+    "title": "FinMarBa: A Market-Informed Dataset for Financial Sentiment Classification",
+    "cats": [
+     "cs.CL",
+     "q-fin.GN"
+    ],
+    "year": 2025,
+    "abstract": "This paper presents a novel hierarchical framework for portfolio optimization, integrating lightweight Large Language Models (LLMs) with Deep Reinforcement Learning (DRL) to combine sentiment signals from financial news with traditional mar\u2026"
+   }
+  },
+  {
+   "cosine": 0.9472,
+   "a": {
+    "id": "2606.00535",
+    "title": "DREAM-S: Speculative Decoding with Searchable Drafting and Target-Aware Refinement for Multimodal Generation",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Speculative decoding (SD) has proven to be an effective technique for accelerating autoregressive generation in large language models (LLMs) however, its application to vision-language models (VLMs) remains relatively unexplored. We propose\u2026"
+   },
+   "b": {
+    "id": "2505.19201",
+    "title": "DREAM: Drafting with Refined Target Features and Entropy-Adaptive Cross-Attention Fusion for Multimodal Speculative Decoding",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2025,
+    "abstract": "Speculative decoding (SD) has emerged as a powerful method for accelerating autoregressive generation in large language models (LLMs), yet its integration into vision-language models (VLMs) remains underexplored. We introduce DREAM, a novel\u2026"
+   }
+  },
+  {
+   "cosine": 0.9427,
+   "a": {
+    "id": "2609.01798",
+    "title": "How Do Prompt Variations Affect Energy Consumption in On-Device LLMs?",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2026,
+    "abstract": "Large language models (LLMs) are increasingly deployed on mobile devices, making energy efficiency a key deployment constraint, yet the energy impact of prompt design remains underexplored. This paper aims to understand how two prompt prope\u2026"
+   },
+   "b": {
+    "id": "2607.22568",
+    "title": "Keyword Matters: Unveiling the Energy Sensitivity of On-Device LLM Prompting",
+    "cats": [
+     "cs.AI",
+     "cs.NI"
+    ],
+    "year": 2026,
+    "abstract": "Large Language Models (LLMs) are increasingly deployed on mobile and embedded devices to improve privacy and reduce network latency. Yet on-device inference faces a fundamental constraint: high energy consumption on battery-powered, resourc\u2026"
+   }
+  },
+  {
+   "cosine": 0.938,
+   "a": {
+    "id": "2610.41165",
+    "title": "LLM Detoxification via Transition-Aware Reward-Guided Representation Sampling",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2026,
+    "abstract": "Large Language Models (LLMs) can generate toxic content, motivating effective test-time detoxification. Existing representation steering methods often rely on static or coarse interventions and provide imprecise guidance because they inadeq\u2026"
+   },
+   "b": {
+    "id": "2510.01243",
+    "title": "Detoxifying Large Language Models via Autoregressive Reward Guided Representation Editing",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2025,
+    "abstract": "Large Language Models (LLMs) have demonstrated impressive performance across various tasks, yet they remain vulnerable to generating toxic content, necessitating detoxification strategies to ensure safe and responsible deployment. Test-time\u2026"
+   }
+  },
+  {
+   "cosine": 0.9363,
+   "a": {
+    "id": "2604.05165",
+    "title": "Learning to Focus: CSI-Free Hierarchical MARL for Reconfigurable Reflectors",
+    "cats": [
+     "cs.AI",
+     "eess.SP"
+    ],
+    "year": 2026,
+    "abstract": "Reconfigurable Intelligent Surfaces (RIS) have the potential to engineer smart radio environments for next-generation millimeter-wave (mmWave) networks. However, the prohibitive computational overhead of Channel State Information (CSI) esti\u2026"
+   },
+   "b": {
+    "id": "2603.07370",
+    "title": "Learning to Reflect: Hierarchical Multi-Agent Reinforcement Learning for CSI-Free mmWave Beam-Focusing",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Reconfigurable Intelligent Surfaces promise to transform wireless environments, yet practical deployment is hindered by the prohibitive overhead of Channel State Information (CSI) estimation and the dimensionality explosion inherent in cent\u2026"
+   }
+  },
+  {
+   "cosine": 0.926,
+   "a": {
+    "id": "2505.24773",
+    "title": "AFLoRA: Adaptive Federated Fine-Tuning of Large Language Models with Resource-Aware Low-Rank Adaption",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2025,
+    "abstract": "Federated fine-tuning has emerged as a promising approach to adapt foundation models to downstream tasks using decentralized data. However, real-world deployment remains challenging due to the high computational and communication demands of\u2026"
+   },
+   "b": {
+    "id": "2602.16936",
+    "title": "Heterogeneous Federated Fine-Tuning with Parallel One-Rank Adaptation",
+    "cats": [
+     "cs.DC"
+    ],
+    "year": 2026,
+    "abstract": "Large Language Models (LLMs) have demonstrated remarkable effectiveness in adapting to downstream tasks through fine-tuning. Federated Learning (FL) extends this capability by enabling collaborative fine-tuning across distributed clients us\u2026"
+   }
+  },
+  {
+   "cosine": 0.9194,
+   "a": {
+    "id": "2608.14376",
+    "title": "CoRun: Padding is Simple and Efficient for Deterministic LLM Inference",
+    "cats": [
+     "cs.OS",
+     "cs.PF"
+    ],
+    "year": 2026,
+    "abstract": "Despite fixed sampling parameters and random seeds, Large Language Model (LLM) inference exhibits output inconsistency, which undermines downstream tasks such as model evaluation and reinforcement learning. A major source of this nondetermi\u2026"
+   },
+   "b": {
+    "id": "2601.17768",
+    "title": "LLM-42: Enabling Determinism in LLM Inference with Verified Speculation",
+    "cats": [
+     "cs.AI",
+     "cs.DC",
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "In LLM inference, the same prompt may yield different outputs across different runs. At the system level, this non-determinism arises from floating-point non-associativity combined with dynamic batching and GPU kernels whose reduction order\u2026"
+   }
+  },
+  {
+   "cosine": 0.9192,
+   "a": {
+    "id": "2207.05692",
+    "title": "Lip-Listening: Mixing Senses to Understand Lips using Cross Modality Knowledge Distillation for Word-Based Models",
+    "cats": [
+     "cs.CL",
+     "cs.MM",
+     "cs.SD",
+     "eess.AS"
+    ],
+    "year": 2022,
+    "abstract": "In this work, we propose a technique to transfer speech recognition capabilities from audio speech recognition systems to visual speech recognizers, where our goal is to utilize audio data during lipreading model training. Impressive progre\u2026"
+   },
+   "b": {
+    "id": "2108.03543",
+    "title": "Spatio-Temporal Attention Mechanism and Knowledge Distillation for Lip Reading",
+    "cats": [
+     "cs.AI",
+     "cs.CV"
+    ],
+    "year": 2021,
+    "abstract": "Despite the advancement in the domain of audio and audio-visual speech recognition, visual speech recognition systems are still quite under-explored due to the visual ambiguity of some phonemes. In this work, we propose a new lip-reading mo\u2026"
+   }
+  },
+  {
+   "cosine": 0.9176,
+   "a": {
+    "id": "2606.02502",
+    "title": "CRAM: Centroid-Routing and Adaptive MoE for Multimodal Continual Instruction Tuning",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2026,
+    "abstract": "Multimodal Large Language Models (MLLMs) unify heterogeneous vision-language tasks under a shared generative framework via instruction tuning, yet real-world deployment demands continuous capability expansion, making Multimodal Continual In\u2026"
+   },
+   "b": {
+    "id": "2602.01990",
+    "title": "SAME: Stabilized Mixture-of-Experts for Multimodal Continual Instruction Tuning",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Multimodal Large Language Models (MLLMs) achieve strong performance through instruction tuning, but real-world deployment requires them to continually expand their capabilities, making Multimodal Continual Instruction Tuning (MCIT) essentia\u2026"
+   }
+  },
+  {
+   "cosine": 0.9144,
+   "a": {
+    "id": "2510.10302",
+    "title": "SP-MoE: Speculative Decoding and Prefetching for Accelerating MoE-based Model Inference",
+    "cats": [
+     "cs.DC"
+    ],
+    "year": 2025,
+    "abstract": "The Mixture-of-Experts (MoE) architecture has been widely adopted in large language models (LLMs) to reduce computation cost through model sparsity. Employing speculative decoding (SD) can further accelerate MoE inference by drafting multip\u2026"
+   },
+   "b": {
+    "id": "2608.21240",
+    "title": "SPICE: Speculative Prefetching with Low-Rank Expert Surrogates and Heterogeneous Orchestration for MoE Inference Acceleration",
+    "cats": [
+     "cs.AR"
+    ],
+    "year": 2026,
+    "abstract": "Mixture-of-Experts (MoE) models are increasingly used in LLMs because sparse activation decouples model capacity from compute cost. However, the large expert parameter footprint often exceeds GPU memory capacity, making inference latency do\u2026"
+   }
+  },
+  {
+   "cosine": 0.9141,
+   "a": {
+    "id": "2508.05658",
+    "title": "Universally Unfiltered and Unseen:Input-Agnostic Multimodal Jailbreaks against Text-to-Image Model Safeguards",
+    "cats": [
+     "cs.CR",
+     "cs.CV",
+     "cs.MM"
+    ],
+    "year": 2025,
+    "abstract": "Various (text) prompt filters and (image) safety checkers have been implemented to mitigate the misuse of Text-to-Image (T2I) models in creating Not-Safe-For-Work (NSFW) content. In order to expose potential security vulnerabilities of such\u2026"
+   },
+   "b": {
+    "id": "2505.18979",
+    "title": "Dynamic Optimization and Safety Indicator Injection for Jailbreaking Text-to-Image Models with Multimodal Safety Filters",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2025,
+    "abstract": "Text-to-image (T2I) models can generate not-safe-for-work (NSFW) content, motivating multi-stage safety pipelines with both text and image filters. Newer LLM-based filters detect latent intent beyond keywords, making token-level perturbatio\u2026"
+   }
+  },
+  {
+   "cosine": 0.9139,
+   "a": {
+    "id": "2611.00171",
+    "title": "Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2026,
+    "abstract": "Text-to-SQL systems translate natural language questions into executable SQL queries, democratizing access to relational data. Early approaches relied on handcrafted rules and template matching, while subsequent neural methods introduced en\u2026"
+   },
+   "b": {
+    "id": "2505.23838",
+    "title": "Exploring the Landscape of Text-to-SQL with Large Language Models: Progresses, Challenges and Opportunities",
+    "cats": [
+     "cs.CL",
+     "cs.IR"
+    ],
+    "year": 2025,
+    "abstract": "Converting natural language (NL) questions into SQL queries, referred to as Text-to-SQL, has emerged as a pivotal technology for facilitating access to relational databases, especially for users without SQL knowledge. Recent progress in lar\u2026"
+   }
+  },
+  {
+   "cosine": 0.9137,
+   "a": {
+    "id": "2505.23838",
+    "title": "Exploring the Landscape of Text-to-SQL with Large Language Models: Progresses, Challenges and Opportunities",
+    "cats": [
+     "cs.CL",
+     "cs.IR"
+    ],
+    "year": 2025,
+    "abstract": "Converting natural language (NL) questions into SQL queries, referred to as Text-to-SQL, has emerged as a pivotal technology for facilitating access to relational databases, especially for users without SQL knowledge. Recent progress in lar\u2026"
+   },
+   "b": {
+    "id": "2408.05109",
+    "title": "A Survey of Text-to-SQL in the Era of LLMs: Where are we, and where are we going?",
+    "cats": [
+     "cs.AI",
+     "cs.DB"
+    ],
+    "year": 2024,
+    "abstract": "Translating users' natural language queries (NL) into SQL queries (i.e., Text-to-SQL, a.k.a. NL2SQL) can significantly reduce barriers to accessing relational databases and support various commercial applications. The performance of Text-to\u2026"
+   }
+  },
+  {
+   "cosine": 0.9125,
+   "a": {
+    "id": "2504.18583",
+    "title": "PARD: Accelerating LLM Inference with Low-Cost PARallel Draft Model Adaptation",
+    "cats": [
+     "cs.LG",
+     "cs.PF"
+    ],
+    "year": 2025,
+    "abstract": "The autoregressive nature of large language models (LLMs) fundamentally limits inference speed, as each forward pass generates only a single token and is often bottlenecked by memory bandwidth. Speculative decoding has emerged as a promisin\u2026"
+   },
+   "b": {
+    "id": "2605.08632",
+    "title": "PARD-2: Target-Aligned Parallel Draft Model for Dual-Mode Speculative Decoding",
+    "cats": [
+     "cs.AI",
+     "cs.CL"
+    ],
+    "year": 2026,
+    "abstract": "Speculative decoding accelerates Large Language Models (LLMs) inference by using a lightweight draft model to propose candidate tokens that are verified in parallel by the target model. However, existing draft model training objectives are \u2026"
+   }
+  },
+  {
+   "cosine": 0.912,
+   "a": {
+    "id": "2609.01168",
+    "title": "Jailbreaking Text-to-Image Models Through Cracks: Navigating Heterogeneous Safety Filters via Multi-Agent Debate",
+    "cats": [
+     "cs.AI",
+     "cs.MM"
+    ],
+    "year": 2026,
+    "abstract": "Text-to-image (T2I) models remain vulnerable to jailbreak attacks that elicit Not-Safe-For-Work (NSFW) content, despite increasingly being guarded by heterogeneous, multi-layer safety stacks combining text filters, image classifiers, and cr\u2026"
+   },
+   "b": {
+    "id": "2505.18979",
+    "title": "Dynamic Optimization and Safety Indicator Injection for Jailbreaking Text-to-Image Models with Multimodal Safety Filters",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2025,
+    "abstract": "Text-to-image (T2I) models can generate not-safe-for-work (NSFW) content, motivating multi-stage safety pipelines with both text and image filters. Newer LLM-based filters detect latent intent beyond keywords, making token-level perturbatio\u2026"
+   }
+  },
+  {
+   "cosine": 0.9118,
+   "a": {
+    "id": "2603.21105",
+    "title": "ResPrune: Text-Conditioned Subspace Reconstruction for Visual Token Pruning in Large Vision-Language Models",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Large Vision-Language Models (LVLMs) rely on dense visual tokens to capture fine-grained visual information, but processing all these tokens incurs substantial computational and memory overhead during inference. To address this issue, we pr\u2026"
+   },
+   "b": {
+    "id": "2508.00553",
+    "title": "HiPrune: Hierarchical Attention for Efficient Token Pruning in Vision-Language Models",
+    "cats": [
+     "cs.CV"
+    ],
+    "year": 2025,
+    "abstract": "Vision-Language Models (VLMs) encode images and videos into abundant tokens, which contain substantial redundancy and computation cost. While visual token pruning mitigates the issue, most existing methods lack insight into the intrinsic pr\u2026"
+   }
+  },
+  {
+   "cosine": 0.9117,
+   "a": {
+    "id": "2609.39329",
+    "title": "PatchKV: Weight-Space Compensation of KV Cache",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Long-context inference with Large Language Models (LLMs) is bottlenecked by the linearly growing memory of the key-value (KV) cache. Existing compression methods reduce the cache through token eviction or approximation, but degrade sharply \u2026"
+   },
+   "b": {
+    "id": "2410.00161",
+    "title": "KV-Compress: Paged KV-Cache Compression with Variable Compression Rates per Attention Head",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2024,
+    "abstract": "Context lengths of Large Language Models (LLMs) have exploded in recent years, with 128k-token context becoming a standard and million-token context becoming a reality. Efficiently supporting long-context inference remains challenging as th\u2026"
+   }
+  },
+  {
+   "cosine": 0.9107,
+   "a": {
+    "id": "2608.29856",
+    "title": "GenRubric: Self-Evolving Rubric Generation for Scalable LLM Evaluation",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2026,
+    "abstract": "Large language models are increasingly used as scalable evaluators for open-ended tasks. However, many LLM judges derive query-specific criteria during scoring, leaving the evaluation requirements insufficiently specified and their coverage\u2026"
+   },
+   "b": {
+    "id": "2610.38220",
+    "title": "Rubricon: Automated Rubric Generation and Refinement for LLM Evaluation and Training",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2026,
+    "abstract": "Rubrics enable reward assignment on tasks without verifiable answers, but are expensive to manually produce from scratch. We present Rubricon, a pipeline that generates discriminative rubrics without requiring human preference labels, rubri\u2026"
+   }
+  },
+  {
+   "cosine": 0.9099,
+   "a": {
+    "id": "2601.15394",
+    "title": "Memorization Dynamics in Knowledge Distillation for Language Models",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2026,
+    "abstract": "Knowledge Distillation (KD) is increasingly adopted to transfer capabilities from large language models to smaller ones, offering significant improvements in efficiency and utility while often surpassing standard fine-tuning. Beyond perform\u2026"
+   },
+   "b": {
+    "id": "2506.16170",
+    "title": "From Teacher to Student: Tracking Memorization Through Model Distillation",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "year": 2025,
+    "abstract": "Large language models (LLMs) are known to memorize parts of their training data, raising important concerns around privacy and security. While previous research has focused on studying memorization in pre-trained models, much less is known \u2026"
+   }
+  },
+  {
+   "cosine": 0.9087,
+   "a": {
+    "id": "2502.13550",
+    "title": "STaR-SQL: Self-Taught Reasoner for Text-to-SQL",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2025,
+    "abstract": "Generating step-by-step \"chain-of-thought\" rationales has proven effective for improving the performance of large language models on complex reasoning tasks. However, applying such techniques to structured tasks, such as text-to-SQL, remain\u2026"
+   },
+   "b": {
+    "id": "2606.15598",
+    "title": "Integrating Reasoning and Generalization in Text-to-SQL via Self-Enhanced Fine-Tuning",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2026,
+    "abstract": "Text-to-SQL aims to translate natural language questions into executable SQL queries over structured databases, enabling non-expert users to access data intuitively. While recent advances in large language models (LLMs) have shown promise i\u2026"
+   }
+  },
+  {
+   "cosine": 0.9086,
+   "a": {
+    "id": "2304.10512",
+    "title": "\"Can We Detect Substance Use Disorder?\": Knowledge and Time Aware Classification on Social Media from Darkweb",
+    "cats": [
+     "cs.CL",
+     "cs.LG",
+     "cs.SI"
+    ],
+    "year": 2023,
+    "abstract": "Opioid and substance misuse is rampant in the United States today, with the phenomenon known as the \"opioid crisis\". The relationship between substance use and mental health has been extensively studied, with one possible relationship being\u2026"
+   },
+   "b": {
+    "id": "2103.15764",
+    "title": "eDarkTrends: Harnessing Social Media Trends in Substance use disorders for Opioid Listings on Cryptomarket",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2021,
+    "abstract": "Opioid and substance misuse is rampant in the United States today, with the phenomenon known as the opioid crisis. The relationship between substance use and mental health has been extensively studied, with one possible relationship being s\u2026"
+   }
+  },
+  {
+   "cosine": 0.9077,
+   "a": {
+    "id": "2606.00995",
+    "title": "Subliminal Learning Is Steering Vector Distillation",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2026,
+    "abstract": "Subliminal learning refers to a student language model acquiring a teacher's traits (e.g. a system-prompted preference for owls) when fine-tuned on the teacher's outputs, despite the outputs being semantically unrelated to those traits. It \u2026"
+   },
+   "b": {
+    "id": "2604.25783",
+    "title": "Subliminal Steering: Stronger Encoding of Hidden Signals",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2026,
+    "abstract": "Subliminal learning describes a student language model inheriting a behavioral bias by fine-tuning on seemingly innocuous data generated by a biased teacher model. Prior work has begun to characterize this phenomenon but leaves open questio\u2026"
+   }
+  },
+  {
+   "cosine": 0.9064,
+   "a": {
+    "id": "2610.31819",
+    "title": "Speculative Diffusion is a Tale of Two Tradeoffs",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Speculative decoding is a technique that accelerates the inference speed of autoregressive large language models (LLMs) by sampling from a faster, lower quality draft model. Traditionally, a fundamental characteristic of speculative decodin\u2026"
+   },
+   "b": {
+    "id": "2510.02358",
+    "title": "DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding",
+    "cats": [
+     "cs.AI",
+     "cs.CL"
+    ],
+    "year": 2025,
+    "abstract": "As large language models (LLMs) scale up, accuracy improves, but the autoregressive (AR) nature of decoding increases latency since each token requires a serial forward pass. Speculative decoding addresses this by employing a fast drafter t\u2026"
+   }
+  },
+  {
+   "cosine": 0.9058,
+   "a": {
+    "id": "2110.08264",
+    "title": "Self-supervised Contrastive Attributed Graph Clustering",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "year": 2021,
+    "abstract": "Attributed graph clustering, which learns node representation from node attribute and topological graph for clustering, is a fundamental but challenging task for graph analysis. Recently, methods based on graph contrastive learning (GCL) ha\u2026"
+   },
+   "b": {
+    "id": "2206.07897",
+    "title": "NCAGC: A Neighborhood Contrast Framework for Attributed Graph Clustering",
+    "cats": [
+     "cs.CV"
+    ],
+    "year": 2022,
+    "abstract": "Attributed graph clustering is one of the most fundamental tasks among graph learning field, the goal of which is to group nodes with similar representations into the same cluster without human annotations. Recent studies based on graph con\u2026"
+   }
+  },
+  {
+   "cosine": 0.9034,
+   "a": {
+    "id": "2603.20004",
+    "title": "Human-Level Text-to-SQL via Reinforcement Learning on Verified Data, Without Pipeline Engineering",
+    "cats": [
+     "cs.CL",
+     "cs.DB"
+    ],
+    "year": 2026,
+    "abstract": "Translating natural language questions to SQL queries (Text-to-SQL) is a long-standing problem in database research. Recent efforts have focused on improving accuracy by building increasingly complex multi-stage large LLM pipelines, layerin\u2026"
+   },
+   "b": {
+    "id": "2509.07159",
+    "title": "PaVeRL-SQL: Text-to-SQL via Partial-Match Rewards and Verbal Reinforcement Learning",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2025,
+    "abstract": "Text-to-SQL models allow users to interact with a database more easily by generating executable SQL statements from natural-language questions. Despite recent successes on simpler databases and questions, current Text-to-SQL methods still s\u2026"
+   }
+  },
+  {
+   "cosine": 0.9023,
+   "a": {
+    "id": "2509.20416",
+    "title": "FastEagle: Cascaded Drafting for Accelerating Speculative Decoding",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2025,
+    "abstract": "Speculative decoding accelerates generation by drafting candidates and verifying them in parallel, yet state-of-the-art drafters (e.g., EAGLE) still require N sequential passes to propose N tokens. We present FastEagle, a non-autoregressive\u2026"
+   },
+   "b": {
+    "id": "2601.19278",
+    "title": "DART: Diffusion-Inspired Speculative Decoding for Fast LLM Inference",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2026,
+    "abstract": "Speculative decoding is an effective and lossless approach for accelerating LLM inference. However, existing widely adopted model-based draft designs, such as EAGLE3, improve accuracy at the cost of multi-step autoregressive inference, resu\u2026"
+   }
+  },
+  {
+   "cosine": 0.9019,
+   "a": {
+    "id": "2610.34260",
+    "title": "MultiEvoSkill: Structure-Aware Multi-Agent Skill Evolution for Generalizable Skill Artifacts",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2026,
+    "abstract": "Skill documents are becoming the default adaptation surface for frozen large language model (LLM) agents, but current skill generators face two key limitations. First, humans and different LLMs differ in how they organize procedural knowled\u2026"
+   },
+   "b": {
+    "id": "2609.21749",
+    "title": "GraphSkillEvo: Evolutionary Optimization of Graph-Structured Agent Skills",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Skills can improve the performance of Large Language Model (LLM) agents by providing task-specific procedural guidance, while skill optimization further improves their effectiveness through iterative refinement. However, existing skill opti\u2026"
+   }
+  },
+  {
+   "cosine": 0.9018,
+   "a": {
+    "id": "2606.11867",
+    "title": "Harnessing Routing Foresight for Micro-step-level MoE load balancing in RL Post-training",
+    "cats": [
+     "cs.DC"
+    ],
+    "year": 2026,
+    "abstract": "Mixture-of-Experts (MoE) and reinforcement learning (RL) post-training now dominate large language model (LLM) development, yet expert load imbalance remains a critical challenge. Existing load-balancing systems target pre-training by relyi\u2026"
+   },
+   "b": {
+    "id": "2605.08639",
+    "title": "ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Load imbalance is a long-standing challenge in Mixture-of-Experts (MoE) training and is exacerbated in reinforcement learning (RL) for LLMs, where hot experts can shift frequently across micro-batches. Existing MoE training systems rely on \u2026"
+   }
+  },
+  {
+   "cosine": 0.9017,
+   "a": {
+    "id": "2505.14652",
+    "title": "General-Reasoner: Advancing LLM Reasoning Across All Domains",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2025,
+    "abstract": "Reinforcement learning (RL) has recently demonstrated strong potential in enhancing the reasoning capabilities of large language models (LLMs). Particularly, the \"Zero\" reinforcement learning introduced by Deepseek-R1-Zero, enables direct R\u2026"
+   },
+   "b": {
+    "id": "2504.13941",
+    "title": "Nemotron-CrossThink: Scaling Self-Learning beyond Math Reasoning",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "year": 2025,
+    "abstract": "Large Language Models (LLMs) have shown strong reasoning capabilities, particularly when enhanced through Reinforcement Learning (RL). While prior work has successfully applied RL to mathematical reasoning -- where rules and correctness are\u2026"
+   }
+  },
+  {
+   "cosine": 0.9007,
+   "a": {
+    "id": "2610.30779",
+    "title": "ProQuant: Preserving Expert Quality over Quantity in Ultra-Low-Bit Quantization of Mixture-of-Experts Models",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2026,
+    "abstract": "Mixture-of-Experts (MoE) large language models reduce computation through sparse activation but still incur substantial storage costs. Mixed-precision post-training quantization (PTQ) reduces these costs by quantizing different model compon\u2026"
+   },
+   "b": {
+    "id": "2605.23078",
+    "title": "GEMQ: Global Expert-Level Mixed-Precision Quantization for MoE LLMs",
+    "cats": [
+     "cs.CL",
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Mixture-of-Experts Large Language Models (MoE-LLMs) achieve strong performance but incur substantial memory overhead due to massive expert parameters. Mixed-precision quantization mitigates this cost by allocating expert-wise bit-widths bas\u2026"
+   }
+  },
+  {
+   "cosine": 0.9006,
+   "a": {
+    "id": "2601.20467",
+    "title": "CtrlCoT: Dual-Granularity Chain-of-Thought Compression for Controllable Reasoning",
+    "cats": [
+     "cs.AI",
+     "cs.CL"
+    ],
+    "year": 2026,
+    "abstract": "Chain-of-thought (CoT) prompting improves LLM reasoning but incurs high latency and memory cost due to verbose traces, motivating CoT compression with preserved correctness. Existing methods either shorten CoTs at the semantic level, which \u2026"
+   },
+   "b": {
+    "id": "2602.08324",
+    "title": "Towards Efficient Large Language Reasoning Models via Extreme-Ratio Chain-of-Thought Compression",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Chain-of-Thought (CoT) reasoning successfully enhances the reasoning capabilities of Large Language Models (LLMs), yet it incurs substantial computational overhead for inference. Existing CoT compression methods often suffer from a critical\u2026"
+   }
+  },
+  {
+   "cosine": 0.9004,
+   "a": {
+    "id": "2512.23017",
+    "title": "Merge before Forget: A Single LoRA Continual Learning via Continual Merging",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2025,
+    "abstract": "Parameter-efficient continual learning has emerged as a promising approach for large language models (LLMs) to mitigate catastrophic forgetting while enabling adaptation to new tasks. Current Low-Rank Adaptation (LoRA) continual learning te\u2026"
+   },
+   "b": {
+    "id": "2409.19611",
+    "title": "Learning Attentional Mixture of LoRAs for Language Model Continual Learning",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2024,
+    "abstract": "Fine-tuning large language models (LLMs) with Low-Rank adaption (LoRA) is widely acknowledged as an effective approach for continual learning for new tasks. However, it often suffers from catastrophic forgetting when dealing with multiple t\u2026"
+   }
+  },
+  {
+   "cosine": 0.9002,
+   "a": {
+    "id": "2603.21862",
+    "title": "Holistic Scaling Laws for Optimal Mixture-of-Experts Architecture Optimization",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Scaling laws govern macroscopic resource allocation for LLMs, yet precise architectural configurations for Mixture-of-Experts (MoE) models remain guided by heuristics. Existing MoE scaling studies either incorporate MoE-specific variables i\u2026"
+   },
+   "b": {
+    "id": "2507.17702",
+    "title": "Towards Greater Leverage: Scaling Laws for Efficient Mixture-of-Experts Language Models",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2025,
+    "abstract": "Mixture-of-Experts (MoE) has become a dominant architecture for scaling Large Language Models (LLMs) efficiently by decoupling total parameters from computational cost. However, this decoupling creates a critical challenge: predicting the m\u2026"
+   }
+  },
+  {
+   "cosine": 0.9001,
+   "a": {
+    "id": "2610.41236",
+    "title": "Experts Exhibit Structured Redundancy: Structure-Preserving Expert Pruning for Mixture-of-Experts Large Language Models",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2026,
+    "abstract": "Sparse MoE mechanism significantly improves the trade-off between model capacity and inference efficiency. However, practical deployment still requires storing all experts, resulting in substantial memory overhead. We show that expert outpu\u2026"
+   },
+   "b": {
+    "id": "2507.00390",
+    "title": "MoNE: Replacing Redundant Experts with Lightweight Novices for Structured Pruning of MoE",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2025,
+    "abstract": "Mixture-of-Experts (MoE) enables efficient scaling of large language models by activating only a subset of experts per input token. However, deploying MoE-based models incurs significant memory overhead due to the need to retain all experts\u2026"
+   }
+  },
+  {
+   "cosine": 0.8998,
+   "a": {
+    "id": "2602.16936",
+    "title": "Heterogeneous Federated Fine-Tuning with Parallel One-Rank Adaptation",
+    "cats": [
+     "cs.DC"
+    ],
+    "year": 2026,
+    "abstract": "Large Language Models (LLMs) have demonstrated remarkable effectiveness in adapting to downstream tasks through fine-tuning. Federated Learning (FL) extends this capability by enabling collaborative fine-tuning across distributed clients us\u2026"
+   },
+   "b": {
+    "id": "2402.11505",
+    "title": "Federated Fine-tuning of Large Language Models under Heterogeneous Tasks and Client Resources",
+    "cats": [
+     "cs.AI",
+     "cs.CL"
+    ],
+    "year": 2024,
+    "abstract": "Federated Learning (FL) has recently been applied to the parameter-efficient fine-tuning of Large Language Models (LLMs). While promising, it raises significant challenges due to the heterogeneous resources and data distributions of clients\u2026"
+   }
+  },
+  {
+   "cosine": 0.8996,
+   "a": {
+    "id": "2606.04446",
+    "title": "D^2SD: Accelerating Speculative Decoding with Dual Diffusion Draft Models",
+    "cats": [
+     "cs.DC",
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Speculative decoding accelerates autoregressive large language model inference by drafting multiple tokens and verifying them in a single target-model forward pass. Recent diffusion-based drafters generate an entire block of tokens in paral\u2026"
+   },
+   "b": {
+    "id": "2510.02358",
+    "title": "DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding",
+    "cats": [
+     "cs.AI",
+     "cs.CL"
+    ],
+    "year": 2025,
+    "abstract": "As large language models (LLMs) scale up, accuracy improves, but the autoregressive (AR) nature of decoding increases latency since each token requires a serial forward pass. Speculative decoding addresses this by employing a fast drafter t\u2026"
+   }
+  },
+  {
+   "cosine": 0.8994,
+   "a": {
+    "id": "2603.21105",
+    "title": "ResPrune: Text-Conditioned Subspace Reconstruction for Visual Token Pruning in Large Vision-Language Models",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "Large Vision-Language Models (LVLMs) rely on dense visual tokens to capture fine-grained visual information, but processing all these tokens incurs substantial computational and memory overhead during inference. To address this issue, we pr\u2026"
+   },
+   "b": {
+    "id": "2603.13394",
+    "title": "Language-Guided Token Compression with Reinforcement Learning in Large Vision-Language Models",
+    "cats": [
+     "cs.CV"
+    ],
+    "year": 2026,
+    "abstract": "Large Vision-Language Models (LVLMs) incur substantial inference costs due to the processing of a vast number of visual tokens. Existing methods typically struggle to model progressive visual token reduction as a multi-step decision process\u2026"
+   }
+  },
+  {
+   "cosine": 0.8984,
+   "a": {
+    "id": "2310.08419",
+    "title": "Jailbreaking Black Box Large Language Models in Twenty Queries",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "year": 2023,
+    "abstract": "There is growing interest in ensuring that large language models (LLMs) align with human values. However, the alignment of such models is vulnerable to adversarial jailbreaks, which coax LLMs into overriding their safety guardrails. The ide\u2026"
+   },
+   "b": {
+    "id": "2501.16727",
+    "title": "xJailbreak: Representation Space Guided Reinforcement Learning for Interpretable LLM Jailbreaking",
+    "cats": [
+     "cs.CL"
+    ],
+    "year": 2025,
+    "abstract": "Safety alignment mechanism are essential for preventing large language models (LLMs) from generating harmful information or unethical content. However, cleverly crafted prompts can bypass these safety measures without accessing the model's \u2026"
+   }
+  },
+  {
+   "cosine": 0.8982,
+   "a": {
+    "id": "2406.07394",
+    "title": "Accessing GPT-4 level Mathematical Olympiad Solutions via Monte Carlo Tree Self-refine with LLaMa-3 8B",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2024,
+    "abstract": "This paper introduces the MCT Self-Refine (MCTSr) algorithm, an innovative integration of Large Language Models (LLMs) with Monte Carlo Tree Search (MCTS), designed to enhance performance in complex mathematical reasoning tasks. Addressing \u2026"
+   },
+   "b": {
+    "id": "2411.15645",
+    "title": "MC-NEST: Enhancing Mathematical Reasoning in Large Language Models leveraging a Monte Carlo Self-Refine Tree",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2024,
+    "abstract": "Mathematical reasoning presents significant challenges for large language models (LLMs). To enhance their capabilities, we propose Monte Carlo Self-Refine Tree (MC-NEST), an extension of Monte Carlo Tree Search that integrates LLM-based sel\u2026"
+   }
+  },
+  {
+   "cosine": 0.8981,
+   "a": {
+    "id": "2610.23006",
+    "title": "Efficient CPU-GPU collaborative MoE inference via Adaptive Expert Assignment",
+    "cats": [
+     "cs.AI"
+    ],
+    "year": 2026,
+    "abstract": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but their large expert memory footprint often exceeds GPU capacity, making expert offloading necessary for memory-constrained inference. However,\u2026"
+   },
+   "b": {
+    "id": "2605.17889",
+    "title": "CoX-MoE: Coalesced Expert Execution for High-Throughput MoE Inference with AMX-Enabled CPU-GPU Co-Execution",
+    "cats": [
+     "cs.LG"
+    ],
+    "year": 2026,
+    "abstract": "The Mixture-of-Experts (MoE) architecture improves computational efficiency via sparse expert activation, but throughput-oriented inference faces substantial GPU memory pressure due to a significant parameter size and intermediate data. Pri\u2026"
+   }
+  }
+ ],
+ "underexplored_islands": [
+  {
+   "cluster": 114,
+   "size": 560,
+   "top_category": "cs.SE",
+   "coherence": 0.82,
+   "examples": [
+    {
+     "id": "2604.16756",
+     "title": "Mitigating Prompt-Induced Cognitive Biases in General-Purpose AI for Software Engineering",
+     "year": 2026
+    },
+    {
+     "id": "2408.04918",
+     "title": "Engaging Developers in Exploratory Unit Testing through Gamification",
+     "year": 2024
+    },
+    {
+     "id": "2601.12811",
+     "title": "Docker Does Not Guarantee Reproducibility",
+     "year": 2026
+    },
+    {
+     "id": "2404.09983",
+     "title": "Hybrid Work meets Agile Software Development: A Systematic Mapping Study",
+     "year": 2024
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3058
+  },
+  {
+   "cluster": 70,
+   "size": 781,
+   "top_category": "cs.DC",
+   "coherence": 0.55,
+   "examples": [
+    {
+     "id": "2302.09551",
+     "title": "Auto.gov: Learning-based Governance for Decentralized Finance (DeFi)",
+     "year": 2023
+    },
+    {
+     "id": "2610.28939",
+     "title": "Koala: Non-disruptive Reconfiguration for Long-running Stateful Dataflows",
+     "year": 2026
+    },
+    {
+     "id": "2511.15421",
+     "title": "When Can You Trust Bitcoin? Value-Dependent Block Confirmation to Determine Transaction Finalit",
+     "year": 2025
+    },
+    {
+     "id": "2311.17668",
+     "title": "RACED: Routing in Payment Channel Networks Using Distributed Hash Tables",
+     "year": 2023
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3393
+  },
+  {
+   "cluster": 87,
+   "size": 1005,
+   "top_category": "cs.IT",
+   "coherence": 0.8,
+   "examples": [
+    {
+     "id": "2107.08607",
+     "title": "A unified polar decoder platform for low-power and low-cost devices",
+     "year": 2021
+    },
+    {
+     "id": "2610.21879",
+     "title": "One generation of the Standard Model as a quantum error-correcting code",
+     "year": 2026
+    },
+    {
+     "id": "2610.35105",
+     "title": "New families of additive non-RS MDS codes and ACD codes from twisted Reed-Solomon codes",
+     "year": 2026
+    },
+    {
+     "id": "2608.20152",
+     "title": "The Generalized Random Access Problem for Linear Codes",
+     "year": 2026
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3445
+  },
+  {
+   "cluster": 71,
+   "size": 964,
+   "top_category": "math.OC",
+   "coherence": 0.56,
+   "examples": [
+    {
+     "id": "1502.01321",
+     "title": "Numerical Solution of Fuzzy Stochastic Differential Equation",
+     "year": 2015
+    },
+    {
+     "id": "2109.08260",
+     "title": "Stochastic Optimal Control of a Sailboat",
+     "year": 2021
+    },
+    {
+     "id": "2610.33132",
+     "title": "A Stationary Mean-Field Model for Carbon Market Stability Reserve",
+     "year": 2026
+    },
+    {
+     "id": "2603.07262",
+     "title": "Existence of the longest arcs for left-invariant three-dimensional contact sub-Lorentzian structures",
+     "year": 2026
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3591
+  },
+  {
+   "cluster": 101,
+   "size": 709,
+   "top_category": "cs.CV",
+   "coherence": 0.63,
+   "examples": [
+    {
+     "id": "2511.19575",
+     "title": "HunyuanOCR Technical Report",
+     "year": 2025
+    },
+    {
+     "id": "2503.06484",
+     "title": "Sign Language Translation using Frame and Event Stream: Benchmark Dataset and Algorithms",
+     "year": 2025
+    },
+    {
+     "id": "2007.03500",
+     "title": "The Go Transformer: Natural Language Modeling for Game Play",
+     "year": 2020
+    },
+    {
+     "id": "1708.07265",
+     "title": "An Image Analysis Approach to the Calligraphy of Books",
+     "year": 2017
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3619
+  },
+  {
+   "cluster": 13,
+   "size": 990,
+   "top_category": "cs.CR",
+   "coherence": 0.61,
+   "examples": [
+    {
+     "id": "2601.07122",
+     "title": "Enhancing Cloud Network Resilience via a Robust LLM-Empowered Multi-Agent Reinforcement Learning Framework",
+     "year": 2026
+    },
+    {
+     "id": "2610.24468",
+     "title": "SENTRY: A Streaming Edge Network Trust Engine for Real-Time Audio Deepfake Detection",
+     "year": 2026
+    },
+    {
+     "id": "2605.24542",
+     "title": "AI-Driven Adaptive Adversaries and the Erosion of Cryptographic Trust in Public Key Systems",
+     "year": 2026
+    },
+    {
+     "id": "2511.17902",
+     "title": "DUPLE: An Intelligent Cross-Deployment Recognition Framework for Fiber-Optic Perimeter Security under Scarce Target Labels",
+     "year": 2025
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3625
+  },
+  {
+   "cluster": 28,
+   "size": 1277,
+   "top_category": "cs.LG",
+   "coherence": 0.8,
+   "examples": [
+    {
+     "id": "2609.24559",
+     "title": "$t_0$: A Time-Series Foundation Model for Forecasting with Context",
+     "year": 2026
+    },
+    {
+     "id": "2606.07569",
+     "title": "TriHead-GAN: A Generative Adversarial Network with Triple-Head Discriminator for Carbon Emission Time Series Generation",
+     "year": 2026
+    },
+    {
+     "id": "2604.16835",
+     "title": "The CTLNet for Shanghai Composite Index Prediction",
+     "year": 2026
+    },
+    {
+     "id": "2603.03963",
+     "title": "TFWaveFormer: Temporal-Frequency Collaborative Multi-level Wavelet Transformer for Dynamic Link Prediction",
+     "year": 2026
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3626
+  },
+  {
+   "cluster": 19,
+   "size": 452,
+   "top_category": "cs.CV",
+   "coherence": 0.57,
+   "examples": [
+    {
+     "id": "2611.02725",
+     "title": "AffToM: Benchmarking Recursive Affective Theory of Mind in Dynamic Multi-Party Interactions",
+     "year": 2026
+    },
+    {
+     "id": "2604.16717",
+     "title": "Detecting Alarming Student Verbal Responses using Text and Audio Classifier",
+     "year": 2026
+    },
+    {
+     "id": "2601.08049",
+     "title": "Integrating Attendance Tracking and Emotion Detection for Enhanced Student Engagement in Smart Classrooms",
+     "year": 2026
+    },
+    {
+     "id": "2508.12742",
+     "title": "On the Importance of Behavioral Nuances: Amplifying Non-Obvious Motor Noise Under True Empirical Considerations May Lead to Briefer Assays and Faster Classification Processes",
+     "year": 2025
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3629
+  },
+  {
+   "cluster": 10,
+   "size": 1741,
+   "top_category": "cs.CV",
+   "coherence": 0.64,
+   "examples": [
+    {
+     "id": "2611.10376",
+     "title": "PhysDNet: Physics-Driven Gradient Amplification for Real-Time Image Dehazing",
+     "year": 2026
+    },
+    {
+     "id": "2605.23282",
+     "title": "Discontinuous Galerkin Neural Operator for Pathology Defocus Deblurring",
+     "year": 2026
+    },
+    {
+     "id": "2601.12257",
+     "title": "Soft Shadow Diffusion (SSD): Physics-inspired Learning for 3D Computational Periscopy",
+     "year": 2026
+    },
+    {
+     "id": "2511.14147",
+     "title": "Imaging with super-resolution in changing random media",
+     "year": 2025
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3643
+  },
+  {
+   "cluster": 7,
+   "size": 1641,
+   "top_category": "cs.CL",
+   "coherence": 0.74,
+   "examples": [
+    {
+     "id": "2601.21796",
+     "title": "KID: Knowledge-Injected Dual-Head Learning for Knowledge-Grounded Harmful Meme Detection",
+     "year": 2026
+    },
+    {
+     "id": "2503.22856",
+     "title": "Generating Synthetic Oracle Datasets to Analyze Noise Impact: A Study on Building Function Classification Using Tweets",
+     "year": 2025
+    },
+    {
+     "id": "2103.09535",
+     "title": "Towards Few-Shot Fact-Checking via Perplexity",
+     "year": 2021
+    },
+    {
+     "id": "2610.27178",
+     "title": "SITO: Sifting a Commercial Text-Safety API for Missed Harm and False Flags in English, Ukrainian and Surzhyk",
+     "year": 2026
+    }
+   ],
+   "max_similarity_to_other_cluster": 0.3677
+  }
+ ],
+ "research_gaps": [
+  {
+   "similarity": 0.4715,
+   "cross_links": 59,
+   "link_rate": 0.027,
+   "a": {
+    "size": 1067,
+    "top_category": "cs.LG",
+    "coherence": 0.52,
+    "examples": [
+     {
+      "id": "2512.20291",
+      "title": "Mixture-of-Experts with Gradient Conflict-Driven Subspace Topology Pruning for Emergent Modularity",
+      "year": 2025
+     },
+     {
+      "id": "2610.37375",
+      "title": "Agent-Conditioned Routing: Diverse Reasoning Paths Within One Frozen Model",
+      "year": 2026
+     },
+     {
+      "id": "2610.37386",
+      "title": "Channel Selection for Mixture-of-Experts Decoding Needs No Calibration Data",
+      "year": 2026
+     },
+     {
+      "id": "2606.21868",
+      "title": "WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware",
+      "year": 2026
+     }
+    ]
+   },
+   "b": {
+    "size": 1117,
+    "top_category": "cs.LG",
+    "coherence": 0.57,
+    "examples": [
+     {
+      "id": "2609.29397",
+      "title": "Baseline Shape Decides the Verdict: A Controlled Re-Examination of Ternary Language Models at 60K Parameters",
+      "year": 2026
+     },
+     {
+      "id": "2603.04005",
+      "title": "Training-Free Rate-Distortion-Perception Traversal With Diffusion",
+      "year": 2026
+     },
+     {
+      "id": "2503.07657",
+      "title": "SplitQuantV2: Enhancing Low-Bit Quantization of LLMs Without GPUs",
+      "year": 2025
+     },
+     {
+      "id": "2604.04722",
+      "title": "Don't Waste Bits! Adaptive KV-Cache Quantization for Lightweight On-Device LLMs",
+      "year": 2026
+     }
+    ]
+   }
+  },
+  {
+   "similarity": 0.4918,
+   "cross_links": 219,
+   "link_rate": 0.0526,
+   "a": {
+    "size": 1067,
+    "top_category": "cs.LG",
+    "coherence": 0.52,
+    "examples": [
+     {
+      "id": "2512.20291",
+      "title": "Mixture-of-Experts with Gradient Conflict-Driven Subspace Topology Pruning for Emergent Modularity",
+      "year": 2025
+     },
+     {
+      "id": "2610.37375",
+      "title": "Agent-Conditioned Routing: Diverse Reasoning Paths Within One Frozen Model",
+      "year": 2026
+     },
+     {
+      "id": "2610.37386",
+      "title": "Channel Selection for Mixture-of-Experts Decoding Needs No Calibration Data",
+      "year": 2026
+     },
+     {
+      "id": "2606.21868",
+      "title": "WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware",
+      "year": 2026
+     }
+    ]
+   },
+   "b": {
+    "size": 3096,
+    "top_category": "cs.CL",
+    "coherence": 0.51,
+    "examples": [
+     {
+      "id": "2611.16321",
+      "title": "From Large Language Models to Efficient System One Models via Adaptive Computation",
+      "year": 2026
+     },
+     {
+      "id": "2512.21911",
+      "title": "Accelerate Speculative Decoding with Sparse Computation in Verification",
+      "year": 2025
+     },
+     {
+      "id": "2512.15653",
+      "title": "Characterizing Mamba's Selective Memory using Auto-Encoders",
+      "year": 2025
+     },
+     {
+      "id": "2611.02529",
+      "title": "Tune the Baseline First: Most of Muon's Scaled Weight Decay Gain Is a Tuning Gap, but Its Small Real Advantage Grows With Model Size",
+      "year": 2026
+     }
+    ]
+   }
+  },
+  {
+   "similarity": 0.4918,
+   "cross_links": 158,
+   "link_rate": 0.0603,
+   "a": {
+    "size": 1554,
+    "top_category": "cs.LG",
+    "coherence": 0.55,
+    "examples": [
+     {
+      "id": "2606.06920",
+      "title": "The Fine-Tuning Trap: Evaluating Negative Transfer and the Role of PEFT in Sub-1B Mathematical Reasoning",
+      "year": 2026
+     },
+     {
+      "id": "2503.23362",
+      "title": "Mixture of Routers",
+      "year": 2025
+     },
+     {
+      "id": "2611.14397",
+      "title": "A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)",
+      "year": 2026
+     },
+     {
+      "id": "2602.07263",
+      "title": "tLoRA: Efficient Multi-LoRA Training with Elastic Shared Super-Models",
+      "year": 2026
+     }
+    ]
+   },
+   "b": {
+    "size": 1067,
+    "top_category": "cs.LG",
+    "coherence": 0.52,
+    "examples": [
+     {
+      "id": "2512.20291",
+      "title": "Mixture-of-Experts with Gradient Conflict-Driven Subspace Topology Pruning for Emergent Modularity",
+      "year": 2025
+     },
+     {
+      "id": "2610.37375",
+      "title": "Agent-Conditioned Routing: Diverse Reasoning Paths Within One Frozen Model",
+      "year": 2026
+     },
+     {
+      "id": "2610.37386",
+      "title": "Channel Selection for Mixture-of-Experts Decoding Needs No Calibration Data",
+      "year": 2026
+     },
+     {
+      "id": "2606.21868",
+      "title": "WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware",
+      "year": 2026
+     }
+    ]
+   }
+  },
+  {
+   "similarity": 0.4881,
+   "cross_links": 211,
+   "link_rate": 0.079,
+   "a": {
+    "size": 1554,
+    "top_category": "cs.LG",
+    "coherence": 0.55,
+    "examples": [
+     {
+      "id": "2606.06920",
+      "title": "The Fine-Tuning Trap: Evaluating Negative Transfer and the Role of PEFT in Sub-1B Mathematical Reasoning",
+      "year": 2026
+     },
+     {
+      "id": "2503.23362",
+      "title": "Mixture of Routers",
+      "year": 2025
+     },
+     {
+      "id": "2611.14397",
+      "title": "A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)",
+      "year": 2026
+     },
+     {
+      "id": "2602.07263",
+      "title": "tLoRA: Efficient Multi-LoRA Training with Elastic Shared Super-Models",
+      "year": 2026
+     }
+    ]
+   },
+   "b": {
+    "size": 1117,
+    "top_category": "cs.LG",
+    "coherence": 0.57,
+    "examples": [
+     {
+      "id": "2609.29397",
+      "title": "Baseline Shape Decides the Verdict: A Controlled Re-Examination of Ternary Language Models at 60K Parameters",
+      "year": 2026
+     },
+     {
+      "id": "2603.04005",
+      "title": "Training-Free Rate-Distortion-Perception Traversal With Diffusion",
+      "year": 2026
+     },
+     {
+      "id": "2503.07657",
+      "title": "SplitQuantV2: Enhancing Low-Bit Quantization of LLMs Without GPUs",
+      "year": 2025
+     },
+     {
+      "id": "2604.04722",
+      "title": "Don't Waste Bits! Adaptive KV-Cache Quantization for Lightweight On-Device LLMs",
+      "year": 2026
+     }
+    ]
+   }
+  }
+ ],
+ "concept_migration": [
+  {
+   "concept": "speculative decoding",
+   "gloss": "draft-and-verify faster generation",
+   "seeds": 10,
+   "by_period": {
+    "2022-2024": {
+     "n": 67,
+     "top": [
+      [
+       "cs.CL",
+       45
+      ],
+      [
+       "cs.LG",
+       19
+      ],
+      [
+       "cs.AI",
+       2
+      ]
+     ]
+    },
+    "2025-2027": {
+     "n": 233,
+     "top": [
+      [
+       "cs.CL",
+       119
+      ],
+      [
+       "cs.LG",
+       73
+      ],
+      [
+       "cs.AI",
+       17
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "id": "2605.11186",
+     "title": "CATS: Cascaded Adaptive Tree Speculation for Memory-Limited LLM Inference Acceleration",
+     "year": 2026
+    },
+    {
+     "id": "2508.09072",
+     "title": "READER: Retrieval-Assisted Drafter for Efficient LLM Inference",
+     "year": 2025
+    },
+    {
+     "id": "2406.02532",
+     "title": "SpecExec: Massively Parallel Speculative Decoding for Interactive LLM Inference on Consumer Devices",
+     "year": 2024
+    },
+    {
+     "id": "2605.29343",
+     "title": "Draft-OPD: On-Policy Distillation for Speculative Draft Models",
+     "year": 2026
+    },
+    {
+     "id": "2605.30852",
+     "title": "Speculative Pipeline Decoding: Higher-Accuracy Drafting with Hidden Latency via Pipeline Parallelism",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "concept": "mixture of experts routing",
+   "gloss": "sparse expert routing",
+   "seeds": 11,
+   "by_period": {
+    "2019-2021": {
+     "n": 4,
+     "top": [
+      [
+       "cs.CL",
+       3
+      ],
+      [
+       "cs.LG",
+       1
+      ]
+     ]
+    },
+    "2022-2024": {
+     "n": 31,
+     "top": [
+      [
+       "cs.LG",
+       15
+      ],
+      [
+       "cs.CL",
+       13
+      ],
+      [
+       "cs.AI",
+       3
+      ]
+     ]
+    },
+    "2025-2027": {
+     "n": 265,
+     "top": [
+      [
+       "cs.LG",
+       145
+      ],
+      [
+       "cs.CL",
+       56
+      ],
+      [
+       "cs.AI",
+       36
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "id": "2604.12374",
+     "title": "Nemotron 3 Super: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning",
+     "year": 2026
+    },
+    {
+     "id": "2509.17238",
+     "title": "MoEs Are Stronger than You Think: Hyper-Parallel Inference Scaling with RoE",
+     "year": 2025
+    },
+    {
+     "id": "2606.10369",
+     "title": "PADD: Path-Aligned Decompression Distillation for Non-Router Teacher to Guide MoE Student Learning",
+     "year": 2026
+    },
+    {
+     "id": "2610.38095",
+     "title": "Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI",
+     "year": 2026
+    },
+    {
+     "id": "2609.26217",
+     "title": "MSA-CITE: A Co-Adapted LoRA Specialist Ecology for Fixed-Budget Small-Model Inference",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "concept": "knowledge distillation of reasoning",
+   "gloss": "compressing reasoning traces",
+   "seeds": 12,
+   "by_period": {
+    "2016-2018": {
+     "n": 3,
+     "top": [
+      [
+       "cs.LG",
+       2
+      ],
+      [
+       "stat.ML",
+       1
+      ]
+     ]
+    },
+    "2019-2021": {
+     "n": 37,
+     "top": [
+      [
+       "cs.LG",
+       18
+      ],
+      [
+       "cs.CL",
+       14
+      ],
+      [
+       "cs.CV",
+       4
+      ]
+     ]
+    },
+    "2022-2024": {
+     "n": 60,
+     "top": [
+      [
+       "cs.LG",
+       25
+      ],
+      [
+       "cs.CL",
+       21
+      ],
+      [
+       "cs.CV",
+       9
+      ]
+     ]
+    },
+    "2025-2027": {
+     "n": 200,
+     "top": [
+      [
+       "cs.LG",
+       105
+      ],
+      [
+       "cs.CL",
+       55
+      ],
+      [
+       "cs.AI",
+       28
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "id": "2608.03796",
+     "title": "Efficient Knowledge Distillation for LLMs: Offline Top-K Logits and a Fused Chunked KL Loss",
+     "year": 2026
+    },
+    {
+     "id": "2607.22629",
+     "title": "Masked Self-Distillation: Internalizing the Chain-of-Thought in Language Models",
+     "year": 2026
+    },
+    {
+     "id": "2110.10305",
+     "title": "When in Doubt, Summon the Titans: Efficient Inference with Large Models",
+     "year": 2021
+    },
+    {
+     "id": "2410.18588",
+     "title": "Knowledge Distillation Using Frontier Open-source LLMs: Generalizability and the Role of Synthetic Data",
+     "year": 2024
+    },
+    {
+     "id": "2603.05421",
+     "title": "DARK: Diagonal-Anchored Repulsive Knowledge Distillation for Vision-Language Models under Extreme Compression",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "concept": "quantisation for inference",
+   "gloss": "low-precision weights and activations",
+   "seeds": 12,
+   "by_period": {
+    "2016-2018": {
+     "n": 2,
+     "top": [
+      [
+       "cs.NE",
+       1
+      ],
+      [
+       "stat.ML",
+       1
+      ]
+     ]
+    },
+    "2019-2021": {
+     "n": 23,
+     "top": [
+      [
+       "cs.LG",
+       11
+      ],
+      [
+       "cs.CL",
+       11
+      ],
+      [
+       "cs.CV",
+       1
+      ]
+     ]
+    },
+    "2022-2024": {
+     "n": 80,
+     "top": [
+      [
+       "cs.LG",
+       46
+      ],
+      [
+       "cs.CL",
+       30
+      ],
+      [
+       "cs.CV",
+       2
+      ]
+     ]
+    },
+    "2025-2027": {
+     "n": 195,
+     "top": [
+      [
+       "cs.LG",
+       106
+      ],
+      [
+       "cs.CL",
+       28
+      ],
+      [
+       "cs.AI",
+       26
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "id": "2605.04062",
+     "title": "EdgeRazor: A Lightweight Framework for Large Language Models via Mixed-Precision Quantization-Aware Distillation",
+     "year": 2026
+    },
+    {
+     "id": "2512.03383",
+     "title": "UniQL: Unified Quantization and Low-rank Compression for Adaptive Edge LLMs",
+     "year": 2025
+    },
+    {
+     "id": "2608.15693",
+     "title": "Large Models for Small Devices: Recent Advances and Empirical Analysis of Edge AI Deployment",
+     "year": 2026
+    },
+    {
+     "id": "2502.00922",
+     "title": "Huff-LLM: End-to-End Lossless Compression for Efficient LLM Inference",
+     "year": 2025
+    },
+    {
+     "id": "2507.16933",
+     "title": "SiLQ: Simple Large Language Model Quantization-Aware Training",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "concept": "state space models",
+   "gloss": "linear-time sequence models",
+   "seeds": 12,
+   "by_period": {
+    "2019-2021": {
+     "n": 1,
+     "top": [
+      [
+       "cs.AI",
+       1
+      ]
+     ]
+    },
+    "2022-2024": {
+     "n": 7,
+     "top": [
+      [
+       "cs.LG",
+       3
+      ],
+      [
+       "cs.AI",
+       3
+      ],
+      [
+       "cs.RO",
+       1
+      ]
+     ]
+    },
+    "2025-2027": {
+     "n": 292,
+     "top": [
+      [
+       "cs.LG",
+       170
+      ],
+      [
+       "cs.AI",
+       72
+      ],
+      [
+       "cs.CL",
+       44
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "id": "2609.36642",
+     "title": "PR-OPD: Privileged Representation On-policy Self-Distillation for Agentic Reinforcement Learning",
+     "year": 2026
+    },
+    {
+     "id": "2604.10674",
+     "title": "Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents",
+     "year": 2026
+    },
+    {
+     "id": "2610.38391",
+     "title": "SCOPE: Selective Critical-Step On-Policy Self-Distillation for Agentic Reinforcement Learning",
+     "year": 2026
+    },
+    {
+     "id": "2608.24114",
+     "title": "AHEAD: Adaptive Hindsight with Environment-Augmented Distillation for Agentic RL",
+     "year": 2026
+    },
+    {
+     "id": "2611.12799",
+     "title": "Agentic-OPD: Recovering Forgotten Agent Capabilities via On-Policy Distillation for Agentic Tasks",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "concept": "agent memory and tool use",
+   "gloss": "long-term memory for agents",
+   "seeds": 12,
+   "by_period": {
+    "2019-2021": {
+     "n": 1,
+     "top": [
+      [
+       "cs.AI",
+       1
+      ]
+     ]
+    },
+    "2022-2024": {
+     "n": 19,
+     "top": [
+      [
+       "cs.LG",
+       9
+      ],
+      [
+       "cs.AI",
+       5
+      ],
+      [
+       "cs.CL",
+       4
+      ]
+     ]
+    },
+    "2025-2027": {
+     "n": 280,
+     "top": [
+      [
+       "cs.LG",
+       120
+      ],
+      [
+       "cs.AI",
+       104
+      ],
+      [
+       "cs.CL",
+       51
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "id": "2604.10674",
+     "title": "Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents",
+     "year": 2026
+    },
+    {
+     "id": "2608.24114",
+     "title": "AHEAD: Adaptive Hindsight with Environment-Augmented Distillation for Agentic RL",
+     "year": 2026
+    },
+    {
+     "id": "2607.21419",
+     "title": "PATS: Policy-Aware Training Scaffolding for Agentic Reinforcement Learning",
+     "year": 2026
+    },
+    {
+     "id": "2611.12799",
+     "title": "Agentic-OPD: Recovering Forgotten Agent Capabilities via On-Policy Distillation for Agentic Tasks",
+     "year": 2026
+    },
+    {
+     "id": "2610.38391",
+     "title": "SCOPE: Selective Critical-Step On-Policy Self-Distillation for Agentic Reinforcement Learning",
+     "year": 2026
+    }
+   ]
+  }
+ ],
+ "year_gap_decay": [
+  {
+   "gap_years": 0,
+   "mean_cosine": 0.7025,
+   "pairs": 963278
+  },
+  {
+   "gap_years": 1,
+   "mean_cosine": 0.6946,
+   "pairs": 1041508
+  },
+  {
+   "gap_years": 2,
+   "mean_cosine": 0.6829,
+   "pairs": 648152
+  },
+  {
+   "gap_years": 3,
+   "mean_cosine": 0.6729,
+   "pairs": 431276
+  },
+  {
+   "gap_years": 4,
+   "mean_cosine": 0.6649,
+   "pairs": 303431
+  },
+  {
+   "gap_years": 5,
+   "mean_cosine": 0.6594,
+   "pairs": 218762
+  },
+  {
+   "gap_years": 6,
+   "mean_cosine": 0.6523,
+   "pairs": 141421
+  },
+  {
+   "gap_years": 7,
+   "mean_cosine": 0.6466,
+   "pairs": 89776
+  },
+  {
+   "gap_years": 8,
+   "mean_cosine": 0.6407,
+   "pairs": 58188
+  },
+  {
+   "gap_years": 9,
+   "mean_cosine": 0.6361,
+   "pairs": 34364
+  },
+  {
+   "gap_years": 10,
+   "mean_cosine": 0.6338,
+   "pairs": 17133
+  },
+  {
+   "gap_years": 11,
+   "mean_cosine": 0.6289,
+   "pairs": 12420
+  },
+  {
+   "gap_years": 12,
+   "mean_cosine": 0.6235,
+   "pairs": 9534
+  },
+  {
+   "gap_years": 13,
+   "mean_cosine": 0.6216,
+   "pairs": 7142
+  },
+  {
+   "gap_years": 14,
+   "mean_cosine": 0.619,
+   "pairs": 5611
+  },
+  {
+   "gap_years": 15,
+   "mean_cosine": 0.6132,
+   "pairs": 3661
+  },
+  {
+   "gap_years": 16,
+   "mean_cosine": 0.6051,
+   "pairs": 2776
+  },
+  {
+   "gap_years": 17,
+   "mean_cosine": 0.6001,
+   "pairs": 2236
+  },
+  {
+   "gap_years": 18,
+   "mean_cosine": 0.6069,
+   "pairs": 1726
+  },
+  {
+   "gap_years": 19,
+   "mean_cosine": 0.588,
+   "pairs": 1346
+  },
+  {
+   "gap_years": 20,
+   "mean_cosine": 0.609,
+   "pairs": 6299
+  }
+ ],
+ "cross_field_anomalies": [
+  {
+   "paper": {
+    "id": "2310.08419",
+    "title": "Jailbreaking Black Box Large Language Models in Twenty Queries",
+    "primary": "cs.LG",
+    "year": 2023,
+    "abstract": "There is growing interest in ensuring that large language models (LLMs) align with human values. However, the alignment of such models is vulnerable to adversarial jailbreaks, which coax LLMs into ove\u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.CL",
+     6
+    ],
+    [
+     "cs.CR",
+     3
+    ],
+    [
+     "cs.AI",
+     1
+    ]
+   ],
+   "mean_cosine": 0.8637
+  },
+  {
+   "paper": {
+    "id": "2608.11688",
+    "title": "APEX: Adaptive Expert Prefetching for Memory-Efficient Edge MoE Inference",
+    "primary": "cs.AR",
+    "year": 2026,
+    "abstract": "Mixture-of-Experts (MoE) models are attractive for edge deployment because they provide high model capacity while activating only a small subset of parameters per token, improving compute efficiency. \u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.LG",
+     5
+    ],
+    [
+     "cs.AI",
+     2
+    ],
+    [
+     "cs.DC",
+     2
+    ]
+   ],
+   "mean_cosine": 0.8613
+  },
+  {
+   "paper": {
+    "id": "2610.02678",
+    "title": "Spend Teacher Tokens Where They Matter: Success-Referenced On-Policy Distillation",
+    "primary": "cs.AI",
+    "year": 2026,
+    "abstract": "On-policy distillation (OPD) combines student-generated rollouts with dense token-level supervision from a teacher, but providing such supervision for every rollout requires substantial teacher comput\u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.LG",
+     6
+    ],
+    [
+     "cs.CL",
+     4
+    ]
+   ],
+   "mean_cosine": 0.86
+  },
+  {
+   "paper": {
+    "id": "2610.17730",
+    "title": "DT-LoRA: Reaching Beyond the Tangent Space of Low-Rank Adaptation",
+    "primary": "cs.CV",
+    "year": 2026,
+    "abstract": "Low-rank adaptation (LoRA) often underperforms full fine-tuning. We investigate this performance gap through a tangent-space lens: factorized updates are confined to the tangent space of the current l\u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.LG",
+     9
+    ],
+    [
+     "cs.AI",
+     1
+    ]
+   ],
+   "mean_cosine": 0.8483
+  },
+  {
+   "paper": {
+    "id": "2504.03784",
+    "title": "Robust Reinforcement Learning from Human Feedback for Large Language Models Fine-Tuning",
+    "primary": "stat.ML",
+    "year": 2025,
+    "abstract": "Reinforcement learning from human feedback (RLHF) has emerged as a key technique for aligning the output of large language models (LLMs) with human preferences. To learn the reward function, most exis\u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.LG",
+     7
+    ],
+    [
+     "cs.CL",
+     2
+    ],
+    [
+     "cs.AI",
+     1
+    ]
+   ],
+   "mean_cosine": 0.8442
+  },
+  {
+   "paper": {
+    "id": "2405.17956",
+    "title": "Unified Preference Optimization: Language Model Alignment Beyond the Preference Frontier",
+    "primary": "cs.AI",
+    "year": 2024,
+    "abstract": "For aligning large language models (LLMs), prior work has leveraged reinforcement learning via human feedback (RLHF) or variations of direct preference optimization (DPO). While DPO offers a simpler f\u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.LG",
+     6
+    ],
+    [
+     "cs.CL",
+     4
+    ]
+   ],
+   "mean_cosine": 0.844
+  },
+  {
+   "paper": {
+    "id": "2608.29622",
+    "title": "AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing",
+    "primary": "cs.MA",
+    "year": 2026,
+    "abstract": "Retrieval-Augmented Generation (RAG) improves the factuality of large language models (LLMs), yet existing RAG systems often struggle with complex, multi-step reasoning that requires adaptive retrieva\u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.CL",
+     6
+    ],
+    [
+     "cs.AI",
+     3
+    ],
+    [
+     "cs.IR",
+     1
+    ]
+   ],
+   "mean_cosine": 0.8433
+  },
+  {
+   "paper": {
+    "id": "2506.03178",
+    "title": "LLaMA-XR: A Novel Framework for Radiology Report Generation using LLaMA and QLoRA Fine Tuning",
+    "primary": "eess.IV",
+    "year": 2025,
+    "abstract": "Automated radiology report generation holds significant potential to reduce radiologists' workload and enhance diagnostic accuracy. However, generating precise and clinically meaningful reports from c\u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.CV",
+     5
+    ],
+    [
+     "cs.CL",
+     4
+    ],
+    [
+     "cs.AI",
+     1
+    ]
+   ],
+   "mean_cosine": 0.84
+  },
+  {
+   "paper": {
+    "id": "2610.25717",
+    "title": "Fine-Grained Units, Flat Decisions: Hierarchical Micro-Expert Pruning for Mixture-of-Experts Models",
+    "primary": "cs.AI",
+    "year": 2026,
+    "abstract": "Micro-expert pruning reduces the capacity of mixture-of-experts (MoE) models by removing coupled channels within routed experts. However, finer pruning granularity alone does not guarantee the preserv\u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.LG",
+     9
+    ],
+    [
+     "cs.CL",
+     1
+    ]
+   ],
+   "mean_cosine": 0.8375
+  },
+  {
+   "paper": {
+    "id": "2512.14069",
+    "title": "RADAR: Accelerate Large Language Model Inference With RL-Based Dynamic Draft Trees",
+    "primary": "cs.AI",
+    "year": 2025,
+    "abstract": "Inference with modern Large Language Models (LLMs) is expensive and slow, and speculative sampling has emerged as an effective solution to this problem. However, the number of calls to the draft model\u2026"
+   },
+   "neighbour_categories": [
+    [
+     "cs.CL",
+     7
+    ],
+    [
+     "cs.LG",
+     3
+    ]
+   ],
+   "mean_cosine": 0.835
+  }
+ ],
+ "stats": {
+  "vectors_indexed": 200002,
+  "categories": 152,
+  "clusters": 133,
+  "mean_random_pair_cosine": 0.2727
+ }
+}
