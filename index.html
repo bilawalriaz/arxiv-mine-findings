@@ -397,7 +397,7 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
     <div class="shead"><span class="num">11</span><h2>Does it actually retrieve?</h2>
       <p>retrieval quality measured on the full index, not a pilot</p></div>
     <h3>Litsearch (300 queries)</h3><table><thead><tr><th>mode</th><th>R@10</th><th>MRR</th><th>nDCG@10</th></tr></thead><tbody><tr><th scope='row'>dense</th><td>0.498</td><td>0.341</td><td>0.381</td></tr></tbody></table>
-    <h3>Litsearch_Subset (60 queries)</h3><table><thead><tr><th>mode</th><th>R@10</th><th>MRR</th><th>nDCG@10</th></tr></thead><tbody><tr><th scope='row'>lexical</th><td>0.075</td><td>0.042</td><td>0.052</td></tr><tr><th scope='row'>hybrid</th><td>0.425</td><td>0.232</td><td>0.285</td></tr></tbody></table>
+    <h3>Litsearch_Subset (60 queries)</h3><table><thead><tr><th>mode</th><th>R@10</th><th>MRR</th><th>nDCG@10</th></tr></thead><tbody><tr><th scope='row'>dense</th><td>0.475</td><td>0.341</td><td>0.380</td></tr><tr><th scope='row'>lexical</th><td>0.075</td><td>0.042</td><td>0.052</td></tr><tr><th scope='row'>hybrid</th><td>0.425</td><td>0.232</td><td>0.285</td></tr></tbody></table>
     <p class="muted" style="font-size:0.85rem">Lexical (BM25) is measured on a 60-query subset:
     a full-corpus BM25 sort costs seconds per query, so running it over all 300 would cost an
     hour. Dense is measured on all 300.</p>
