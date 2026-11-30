@@ -279,12 +279,16 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
       </div>
     </article>
     <p class='muted'>Excluded from the twins above: <b>9</b> high-similarity pairs share at least one author — the same work listed under two categories, not independent discovery. Examples:</p><ul class='plain'><li><a href='https://arxiv.org/abs/2507.18560'>HARLF: Hierarchical Reinforcement Learning and Lightweight LLM-Driven Sentiment Integration for Financial Portfolio Optimization</a> <span class='yr'>0.969</span><br><span class='muted'>↔ <a href='https://arxiv.org/abs/2507.22932'>FinMarBa: A Market-Informed Dataset for Financial Sentiment Classification</a></span></li><li><a href='https://arxiv.org/abs/2307.08562'>Interferometric single-pixel imaging with a multicore fiber</a> <span class='yr'>0.962</span><br><span class='muted'>↔ <a href='https://arxiv.org/abs/2306.12698'>Interferometric lensless imaging: rank-one projections of image frequencies with speckle illuminations</a></span></li><li><a href='https://arxiv.org/abs/2311.10411'>On exploiting the synaptic interaction properties to obtain frequency-specific neurons</a> <span class='yr'>0.959</span><br><span class='muted'>↔ <a href='https://arxiv.org/abs/2310.15635'>Exploitation des propri{\&#x27;e}t{\&#x27;e}s de saturation synaptique pour obtenir un neurone {\`a} fr{\&#x27;e}quence sp{\&#x27;e}cifique</a></span></li><li><a href='https://arxiv.org/abs/2611.11823'>AscSpMM: Efficient SpMM on Ascend NPUs via Pipelined Vector-Cube Collaboration</a> <span class='yr'>0.950</span><br><span class='muted'>↔ <a href='https://arxiv.org/abs/2611.01936'>Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs</a></span></li><li><a href='https://arxiv.org/abs/2606.00535'>DREAM-S: Speculative Decoding with Searchable Drafting and Target-Aware Refinement for Multimodal Generation</a> <span class='yr'>0.947</span><br><span class='muted'>↔ <a href='https://arxiv.org/abs/2505.19201'>DREAM: Drafting with Refined Target Features and Entropy-Adaptive Cross-Attention Fusion for Multimodal Speculative Decoding</a></span></li></ul>
+    <p class="muted" style="font-size:0.85rem">Caveat: author overlap only catches some of the
+    same-work cases. Companion papers from one project with disjoint author lists (a system
+    paper and its retrospective, a model and its successor) still read as near-identical —
+    treat each pair as a lead to check, not a claim of independent discovery.</p>
   </section>
 
   <section id="gaps">
     <div class="shead"><span class="num">02</span><h2>Research gaps</h2>
       <p>cluster pairs whose centroids are similar but whose papers almost never cross-link</p></div>
-    <p class='muted'>No gap candidates in this sample.</p>
+    <p>No cluster pair clears this bar: at ≥0.60 centroid similarity, in different dominant categories, with few cross-links. At 160-cluster granularity the literature is densely connected — the interesting structure is in the twins, not in holes.</p>
   </section>
 
   <section id="islands">
@@ -393,6 +397,10 @@ footer { border-top:1px solid var(--rule); padding-top:22px; color:var(--muted);
     <div class="shead"><span class="num">11</span><h2>Does it actually retrieve?</h2>
       <p>retrieval quality measured on the full index, not a pilot</p></div>
     <h3>Litsearch (300 queries)</h3><table><thead><tr><th>mode</th><th>R@10</th><th>MRR</th><th>nDCG@10</th></tr></thead><tbody><tr><th scope='row'>dense</th><td>0.498</td><td>0.341</td><td>0.381</td></tr></tbody></table>
+    <h3>Litsearch_Subset (60 queries)</h3><table><thead><tr><th>mode</th><th>R@10</th><th>MRR</th><th>nDCG@10</th></tr></thead><tbody><tr><th scope='row'>lexical</th><td>0.075</td><td>0.042</td><td>0.052</td></tr><tr><th scope='row'>hybrid</th><td>0.425</td><td>0.232</td><td>0.285</td></tr></tbody></table>
+    <p class="muted" style="font-size:0.85rem">Lexical (BM25) is measured on a 60-query subset:
+    a full-corpus BM25 sort costs seconds per query, so running it over all 300 would cost an
+    hour. Dense is measured on all 300.</p>
     <h3>Curated (16 queries)</h3><table><thead><tr><th>mode</th><th>R@10</th><th>MRR</th><th>nDCG@10</th></tr></thead><tbody><tr><th scope='row'>dense</th><td>0.016</td><td>0.021</td><td>0.031</td></tr></tbody></table>
   </section>
 
